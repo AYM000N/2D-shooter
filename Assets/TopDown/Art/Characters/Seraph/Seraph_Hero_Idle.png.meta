@@ -1,0 +1,3359 @@
+fileFormatVersion: 2
+guid: bee291601ff7bfe142b08a3564da6d10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Seraph_Hero_Idle_south_00
+  - first:
+      213: 21300002
+    second: Seraph_Hero_Idle_south_01
+  - first:
+      213: 21300004
+    second: Seraph_Hero_Idle_south_02
+  - first:
+      213: 21300006
+    second: Seraph_Hero_Idle_south_03
+  - first:
+      213: 21300008
+    second: Seraph_Hero_Idle_south_04
+  - first:
+      213: 21300010
+    second: Seraph_Hero_Idle_south_05
+  - first:
+      213: 21300012
+    second: Seraph_Hero_Idle_south_06
+  - first:
+      213: 21300014
+    second: Seraph_Hero_Idle_south_07
+  - first:
+      213: 21300016
+    second: Seraph_Hero_Idle_south_08
+  - first:
+      213: 21300018
+    second: Seraph_Hero_Idle_south_09
+  - first:
+      213: 21300020
+    second: Seraph_Hero_Idle_south_10
+  - first:
+      213: 21300022
+    second: Seraph_Hero_Idle_south_11
+  - first:
+      213: 21300024
+    second: Seraph_Hero_Idle_south_12
+  - first:
+      213: 21300026
+    second: Seraph_Hero_Idle_south_13
+  - first:
+      213: 21300028
+    second: Seraph_Hero_Idle_south_14
+  - first:
+      213: 21300030
+    second: Seraph_Hero_Idle_south_15
+  - first:
+      213: 21300032
+    second: Seraph_Hero_Idle_south-east_00
+  - first:
+      213: 21300034
+    second: Seraph_Hero_Idle_south-east_01
+  - first:
+      213: 21300036
+    second: Seraph_Hero_Idle_south-east_02
+  - first:
+      213: 21300038
+    second: Seraph_Hero_Idle_south-east_03
+  - first:
+      213: 21300040
+    second: Seraph_Hero_Idle_south-east_04
+  - first:
+      213: 21300042
+    second: Seraph_Hero_Idle_south-east_05
+  - first:
+      213: 21300044
+    second: Seraph_Hero_Idle_south-east_06
+  - first:
+      213: 21300046
+    second: Seraph_Hero_Idle_south-east_07
+  - first:
+      213: 21300048
+    second: Seraph_Hero_Idle_south-east_08
+  - first:
+      213: 21300050
+    second: Seraph_Hero_Idle_south-east_09
+  - first:
+      213: 21300052
+    second: Seraph_Hero_Idle_south-east_10
+  - first:
+      213: 21300054
+    second: Seraph_Hero_Idle_south-east_11
+  - first:
+      213: 21300056
+    second: Seraph_Hero_Idle_south-east_12
+  - first:
+      213: 21300058
+    second: Seraph_Hero_Idle_south-east_13
+  - first:
+      213: 21300060
+    second: Seraph_Hero_Idle_south-east_14
+  - first:
+      213: 21300062
+    second: Seraph_Hero_Idle_south-east_15
+  - first:
+      213: 21300064
+    second: Seraph_Hero_Idle_east_00
+  - first:
+      213: 21300066
+    second: Seraph_Hero_Idle_east_01
+  - first:
+      213: 21300068
+    second: Seraph_Hero_Idle_east_02
+  - first:
+      213: 21300070
+    second: Seraph_Hero_Idle_east_03
+  - first:
+      213: 21300072
+    second: Seraph_Hero_Idle_east_04
+  - first:
+      213: 21300074
+    second: Seraph_Hero_Idle_east_05
+  - first:
+      213: 21300076
+    second: Seraph_Hero_Idle_east_06
+  - first:
+      213: 21300078
+    second: Seraph_Hero_Idle_east_07
+  - first:
+      213: 21300080
+    second: Seraph_Hero_Idle_east_08
+  - first:
+      213: 21300082
+    second: Seraph_Hero_Idle_east_09
+  - first:
+      213: 21300084
+    second: Seraph_Hero_Idle_east_10
+  - first:
+      213: 21300086
+    second: Seraph_Hero_Idle_east_11
+  - first:
+      213: 21300088
+    second: Seraph_Hero_Idle_east_12
+  - first:
+      213: 21300090
+    second: Seraph_Hero_Idle_east_13
+  - first:
+      213: 21300092
+    second: Seraph_Hero_Idle_east_14
+  - first:
+      213: 21300094
+    second: Seraph_Hero_Idle_east_15
+  - first:
+      213: 21300096
+    second: Seraph_Hero_Idle_north-east_00
+  - first:
+      213: 21300098
+    second: Seraph_Hero_Idle_north-east_01
+  - first:
+      213: 21300100
+    second: Seraph_Hero_Idle_north-east_02
+  - first:
+      213: 21300102
+    second: Seraph_Hero_Idle_north-east_03
+  - first:
+      213: 21300104
+    second: Seraph_Hero_Idle_north-east_04
+  - first:
+      213: 21300106
+    second: Seraph_Hero_Idle_north-east_05
+  - first:
+      213: 21300108
+    second: Seraph_Hero_Idle_north-east_06
+  - first:
+      213: 21300110
+    second: Seraph_Hero_Idle_north-east_07
+  - first:
+      213: 21300112
+    second: Seraph_Hero_Idle_north-east_08
+  - first:
+      213: 21300114
+    second: Seraph_Hero_Idle_north-east_09
+  - first:
+      213: 21300116
+    second: Seraph_Hero_Idle_north-east_10
+  - first:
+      213: 21300118
+    second: Seraph_Hero_Idle_north-east_11
+  - first:
+      213: 21300120
+    second: Seraph_Hero_Idle_north-east_12
+  - first:
+      213: 21300122
+    second: Seraph_Hero_Idle_north-east_13
+  - first:
+      213: 21300124
+    second: Seraph_Hero_Idle_north-east_14
+  - first:
+      213: 21300126
+    second: Seraph_Hero_Idle_north-east_15
+  - first:
+      213: 21300128
+    second: Seraph_Hero_Idle_north_00
+  - first:
+      213: 21300130
+    second: Seraph_Hero_Idle_north_01
+  - first:
+      213: 21300132
+    second: Seraph_Hero_Idle_north_02
+  - first:
+      213: 21300134
+    second: Seraph_Hero_Idle_north_03
+  - first:
+      213: 21300136
+    second: Seraph_Hero_Idle_north_04
+  - first:
+      213: 21300138
+    second: Seraph_Hero_Idle_north_05
+  - first:
+      213: 21300140
+    second: Seraph_Hero_Idle_north_06
+  - first:
+      213: 21300142
+    second: Seraph_Hero_Idle_north_07
+  - first:
+      213: 21300144
+    second: Seraph_Hero_Idle_north_08
+  - first:
+      213: 21300146
+    second: Seraph_Hero_Idle_north_09
+  - first:
+      213: 21300148
+    second: Seraph_Hero_Idle_north_10
+  - first:
+      213: 21300150
+    second: Seraph_Hero_Idle_north_11
+  - first:
+      213: 21300152
+    second: Seraph_Hero_Idle_north_12
+  - first:
+      213: 21300154
+    second: Seraph_Hero_Idle_north_13
+  - first:
+      213: 21300156
+    second: Seraph_Hero_Idle_north_14
+  - first:
+      213: 21300158
+    second: Seraph_Hero_Idle_north_15
+  - first:
+      213: 21300160
+    second: Seraph_Hero_Idle_north-west_00
+  - first:
+      213: 21300162
+    second: Seraph_Hero_Idle_north-west_01
+  - first:
+      213: 21300164
+    second: Seraph_Hero_Idle_north-west_02
+  - first:
+      213: 21300166
+    second: Seraph_Hero_Idle_north-west_03
+  - first:
+      213: 21300168
+    second: Seraph_Hero_Idle_north-west_04
+  - first:
+      213: 21300170
+    second: Seraph_Hero_Idle_north-west_05
+  - first:
+      213: 21300172
+    second: Seraph_Hero_Idle_north-west_06
+  - first:
+      213: 21300174
+    second: Seraph_Hero_Idle_north-west_07
+  - first:
+      213: 21300176
+    second: Seraph_Hero_Idle_north-west_08
+  - first:
+      213: 21300178
+    second: Seraph_Hero_Idle_north-west_09
+  - first:
+      213: 21300180
+    second: Seraph_Hero_Idle_north-west_10
+  - first:
+      213: 21300182
+    second: Seraph_Hero_Idle_north-west_11
+  - first:
+      213: 21300184
+    second: Seraph_Hero_Idle_north-west_12
+  - first:
+      213: 21300186
+    second: Seraph_Hero_Idle_north-west_13
+  - first:
+      213: 21300188
+    second: Seraph_Hero_Idle_north-west_14
+  - first:
+      213: 21300190
+    second: Seraph_Hero_Idle_north-west_15
+  - first:
+      213: 21300192
+    second: Seraph_Hero_Idle_west_00
+  - first:
+      213: 21300194
+    second: Seraph_Hero_Idle_west_01
+  - first:
+      213: 21300196
+    second: Seraph_Hero_Idle_west_02
+  - first:
+      213: 21300198
+    second: Seraph_Hero_Idle_west_03
+  - first:
+      213: 21300200
+    second: Seraph_Hero_Idle_west_04
+  - first:
+      213: 21300202
+    second: Seraph_Hero_Idle_west_05
+  - first:
+      213: 21300204
+    second: Seraph_Hero_Idle_west_06
+  - first:
+      213: 21300206
+    second: Seraph_Hero_Idle_west_07
+  - first:
+      213: 21300208
+    second: Seraph_Hero_Idle_west_08
+  - first:
+      213: 21300210
+    second: Seraph_Hero_Idle_west_09
+  - first:
+      213: 21300212
+    second: Seraph_Hero_Idle_west_10
+  - first:
+      213: 21300214
+    second: Seraph_Hero_Idle_west_11
+  - first:
+      213: 21300216
+    second: Seraph_Hero_Idle_west_12
+  - first:
+      213: 21300218
+    second: Seraph_Hero_Idle_west_13
+  - first:
+      213: 21300220
+    second: Seraph_Hero_Idle_west_14
+  - first:
+      213: 21300222
+    second: Seraph_Hero_Idle_west_15
+  - first:
+      213: 21300224
+    second: Seraph_Hero_Idle_south-west_00
+  - first:
+      213: 21300226
+    second: Seraph_Hero_Idle_south-west_01
+  - first:
+      213: 21300228
+    second: Seraph_Hero_Idle_south-west_02
+  - first:
+      213: 21300230
+    second: Seraph_Hero_Idle_south-west_03
+  - first:
+      213: 21300232
+    second: Seraph_Hero_Idle_south-west_04
+  - first:
+      213: 21300234
+    second: Seraph_Hero_Idle_south-west_05
+  - first:
+      213: 21300236
+    second: Seraph_Hero_Idle_south-west_06
+  - first:
+      213: 21300238
+    second: Seraph_Hero_Idle_south-west_07
+  - first:
+      213: 21300240
+    second: Seraph_Hero_Idle_south-west_08
+  - first:
+      213: 21300242
+    second: Seraph_Hero_Idle_south-west_09
+  - first:
+      213: 21300244
+    second: Seraph_Hero_Idle_south-west_10
+  - first:
+      213: 21300246
+    second: Seraph_Hero_Idle_south-west_11
+  - first:
+      213: 21300248
+    second: Seraph_Hero_Idle_south-west_12
+  - first:
+      213: 21300250
+    second: Seraph_Hero_Idle_south-west_13
+  - first:
+      213: 21300252
+    second: Seraph_Hero_Idle_south-west_14
+  - first:
+      213: 21300254
+    second: Seraph_Hero_Idle_south-west_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad5e076c6ed254273d114c904ba798f
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06b28326c0eecd7671d33942fd6de3b4
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2835631acf160497ce9b968188827d58
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3df6e31ddadaf1eab1aa5436d48faa23
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614e4b96bedf62cead79c9ed2e2409cf
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3402215c962ebcb249217213acd76b
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba429a8e4536abe3ee499ccdb77cf560
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac6a7d44a77e178293ff6d95b1878cd
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a6b460ef840c0012811204748a81df
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c342a918583c93cced30a8a104a6e49
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0480704e9fa791b9f452955b17bf79e
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b40ea8cbbbd1b569aa4d4140ebf2212
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c990f409a5bfda6a88993036e752823
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a74ffab8b6c9b269022134d7ffc9bad0
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 365570f2d03527b929ef4fd3367d2e66
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 1022
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a2f0b6d08218612aaff44b5d079c4a0
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c73497dd252ef027d5559c8b8c002ac
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5f73d20610533c3f9100d271aacf36f
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c74d569de10ed764412a382d93dfda3
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 718a62a279627f6403c48e8610660dc7
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db482b40da4dd05ad1e50569c2066a0
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5d7e19eda6058c0342e4b5421de145
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 978cf6ea1f81eebb39082a8dfb30a443
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8dfaa6a3b160f489cd5d59fb932220a
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1917656b26501cd54b38e9377d68d142
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e3808bb0e802e259bb661db396ac388
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 548743182a4e84b7e6cf4ea20a656977
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd63d1495e9af1a01f85b15fdf4d770
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13302f5e1baf42c0bfc1a0e15280cb24
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b952e3f6c6bf5c7bfb42f85e465ad169
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7762d9e280e85c0e85ff218869bba54
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-east_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 876
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6de81b240b488b54ea61c43ab0a40fe
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01843494e7ea1bed558cfc3bcc56b26
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a36726c434ac1a3e518fb2780fa3f48
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15f09ebdaefdaf3f995e6b9dc57ddc17
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dae4bf15db4e28b9c2d1ced4cbdfcf7
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a52611bedc3de889184fa1eb2c5b34
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689aa1d1184fc187ac762bc08125acba
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75fae278c47c839f50a8f791f23535ff
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c5262bb56a850cfb321a89d1cefe611
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c82a3e485f339af28fac2f6640b721e
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760e25ea38508900cac7c2baf8856ffb
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32787f27efb13c1afac3ca2a81dec327
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47742646c8283c5a4a7513f777ad94ca
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4442734c6fb0fed2faa5609f71d3f15
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93551e79d97050cd82c680dbc95a7014
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15142a1312949c61d13a741154f12434
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_east_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 730
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088b577e3df1a16241b48f7f7f4294db
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896782c7e4f230be31e2567a3d7cf46e
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab28ed203657ff080d46fea58464e04c
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172971e0b6e4f03adc958f86f24fa902
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5a4c1edb0ae2b8de9f52e77798cbd8
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1eaf36f528dfa889c9325261a0ba0a
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5faeb301e2c26b5e0525cbb6664ffded
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14370b13c0e44cdcf0806c4710203455
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67404bab06e472ac17c03b1f66813856
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c4696d55da5d337a720e7077d226a4
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e49653b698ed6e8b3d125221e2e323
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f8d2185cb292f4b5ef9ee5b17ddd2f3
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12a43050b0541b38d7888c331bd416f
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f79f98104aafda556abd75f0e2874ece
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e17115a909845e1f8a1f98d23452764
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2de2c81f51a267259e53d0c23628cd3
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-east_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 584
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7dae5c0b5c15185bc0937434ba220c
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f10c6db663d1831d0ca30261716189b
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7776a2111971fec5d9794c4cffceb836
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e96583a07ab2843b2a4c70957003e793
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3833d37ed86008d2f41fa0816b14637f
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8fde5f73049f01596f75dcbb58898f
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89649663e02fb41c78a7c7a3e54d8658
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6637cbff3cb47a9951fdd54b6a3cdc1b
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb46ae6203b50e30b7cf505d81c5b72
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1662ac86452c27a482cc6894a1119d2b
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224482497599be18573c943ba85765b8
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5fc983233cc2f6ad09a731c6a2a078
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca9e03bef30f7386ffcd4c7872633fc
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d750dd530e1b79d635a6bcc87b51b50e
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c13de2e03fd2961a6072837c28bd209e
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ac370bf5209eb4de3955ec84088102
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 438
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7b891904065dcd9fe82b44a68d8fa6
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550c01bf0d9dd96145e65999cd6e726b
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9a0d2b631392416fc248b5a862c496
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 649fcf0682955fe7f618e551a9a4a4ce
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176c9713c8764b8d0038fd4894eb1e5f
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adf29e3fa5c14a3fac5186e770f42a5e
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60032ae82795e4a48249825c8c03f0a0
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda3e7a2ff53c039358646e723d48352
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d09d0ce640fa80cc6638cb0e922599
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149489de2eace8142f98dcc11192a32e
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da5e2eaf5cf2ac6a851ed02105c9b2b8
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7248820e3e218369bef6a27b71f7fc4
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a21b5c0b3ab5830493fd213b623c34bd
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8480db03ba3e314ae5a64d07651c6d6
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22fbddaf9cdbcfa83bb4d0e55383f499
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef4034184e871865c848d60e305150ed
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_north-west_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 292
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cbf8ffa0612bf51e3c09ba89e7e7692
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c888594e81ee09cd139b3c216a527d
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 687d192d103753e7ffb31aa86f18e9ce
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf3c2f05340ae5eb54d66b2ff6143d0
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 548751411894f9f061f1118e94fc77c2
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a948f4dfb76c063b6a0f2e28f024a053
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f1bc72458e5a8fbd85350787cf6985
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 161e50fc53f75548f57c5025dfa7add2
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310ae810411e5b9f0834cceb90b775be
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fbec6523e4e2f44c52d90212f57c781
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d158f4460ec7ad6ce286442b5c3a136
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d015ba70198ae98f742781858b10faae
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abca0fa3a5a57f16fedaec6274ac739
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248ed0323083042e014cdaa77d10476c
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69d40b19bbf6f737ec32301315041f6
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e4887ca8fc8fccc3a874ab7bcf2883
+      internalID: 21300220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_west_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 146
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08483a443c9b0d3f0730def4e146efb0
+      internalID: 21300222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81bcd29a296be94f4a24cff04f116e96
+      internalID: 21300224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee5af3ceef45a9f2c5731f0cad21f7c6
+      internalID: 21300226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b4f38cd3a8395ad264ccfa021eec46
+      internalID: 21300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00be018ebeff2f568ec83ebf1109220d
+      internalID: 21300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b967cc941d74511c7ed211bbe08a106d
+      internalID: 21300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbec4740c637cf86f818adf51265133c
+      internalID: 21300234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d91fe3c8298aeceda7a1c0282766d70
+      internalID: 21300236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12c368b397784c72f381bd306e1b844
+      internalID: 21300238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_08
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc3f472808ff402a3ce800ea123d8e0
+      internalID: 21300240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_09
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31d611ff20a553b6df80af9cc25d6ec
+      internalID: 21300242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_10
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcaf0304e7cfcb84709c6a54719998cb
+      internalID: 21300244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_11
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16313f27d7287b4f16653a8578131c09
+      internalID: 21300246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_12
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d27568c8c3b17ba42090f3c7387f9810
+      internalID: 21300248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_13
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43beecadf8c7e37baf2dbdf4de8ccf4d
+      internalID: 21300250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_14
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8419c75444c1506d5a6bca6ec35bc9eb
+      internalID: 21300252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Idle_south-west_15
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 0
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17509f88d4281700e6fb7306c5c3b14
+      internalID: 21300254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: b44216f007a04a2ed2b764297826f85e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Seraph_Hero_Idle_south_00: 21300000
+      Seraph_Hero_Idle_south_01: 21300002
+      Seraph_Hero_Idle_south_02: 21300004
+      Seraph_Hero_Idle_south_03: 21300006
+      Seraph_Hero_Idle_south_04: 21300008
+      Seraph_Hero_Idle_south_05: 21300010
+      Seraph_Hero_Idle_south_06: 21300012
+      Seraph_Hero_Idle_south_07: 21300014
+      Seraph_Hero_Idle_south_08: 21300016
+      Seraph_Hero_Idle_south_09: 21300018
+      Seraph_Hero_Idle_south_10: 21300020
+      Seraph_Hero_Idle_south_11: 21300022
+      Seraph_Hero_Idle_south_12: 21300024
+      Seraph_Hero_Idle_south_13: 21300026
+      Seraph_Hero_Idle_south_14: 21300028
+      Seraph_Hero_Idle_south_15: 21300030
+      Seraph_Hero_Idle_south-east_00: 21300032
+      Seraph_Hero_Idle_south-east_01: 21300034
+      Seraph_Hero_Idle_south-east_02: 21300036
+      Seraph_Hero_Idle_south-east_03: 21300038
+      Seraph_Hero_Idle_south-east_04: 21300040
+      Seraph_Hero_Idle_south-east_05: 21300042
+      Seraph_Hero_Idle_south-east_06: 21300044
+      Seraph_Hero_Idle_south-east_07: 21300046
+      Seraph_Hero_Idle_south-east_08: 21300048
+      Seraph_Hero_Idle_south-east_09: 21300050
+      Seraph_Hero_Idle_south-east_10: 21300052
+      Seraph_Hero_Idle_south-east_11: 21300054
+      Seraph_Hero_Idle_south-east_12: 21300056
+      Seraph_Hero_Idle_south-east_13: 21300058
+      Seraph_Hero_Idle_south-east_14: 21300060
+      Seraph_Hero_Idle_south-east_15: 21300062
+      Seraph_Hero_Idle_east_00: 21300064
+      Seraph_Hero_Idle_east_01: 21300066
+      Seraph_Hero_Idle_east_02: 21300068
+      Seraph_Hero_Idle_east_03: 21300070
+      Seraph_Hero_Idle_east_04: 21300072
+      Seraph_Hero_Idle_east_05: 21300074
+      Seraph_Hero_Idle_east_06: 21300076
+      Seraph_Hero_Idle_east_07: 21300078
+      Seraph_Hero_Idle_east_08: 21300080
+      Seraph_Hero_Idle_east_09: 21300082
+      Seraph_Hero_Idle_east_10: 21300084
+      Seraph_Hero_Idle_east_11: 21300086
+      Seraph_Hero_Idle_east_12: 21300088
+      Seraph_Hero_Idle_east_13: 21300090
+      Seraph_Hero_Idle_east_14: 21300092
+      Seraph_Hero_Idle_east_15: 21300094
+      Seraph_Hero_Idle_north-east_00: 21300096
+      Seraph_Hero_Idle_north-east_01: 21300098
+      Seraph_Hero_Idle_north-east_02: 21300100
+      Seraph_Hero_Idle_north-east_03: 21300102
+      Seraph_Hero_Idle_north-east_04: 21300104
+      Seraph_Hero_Idle_north-east_05: 21300106
+      Seraph_Hero_Idle_north-east_06: 21300108
+      Seraph_Hero_Idle_north-east_07: 21300110
+      Seraph_Hero_Idle_north-east_08: 21300112
+      Seraph_Hero_Idle_north-east_09: 21300114
+      Seraph_Hero_Idle_north-east_10: 21300116
+      Seraph_Hero_Idle_north-east_11: 21300118
+      Seraph_Hero_Idle_north-east_12: 21300120
+      Seraph_Hero_Idle_north-east_13: 21300122
+      Seraph_Hero_Idle_north-east_14: 21300124
+      Seraph_Hero_Idle_north-east_15: 21300126
+      Seraph_Hero_Idle_north_00: 21300128
+      Seraph_Hero_Idle_north_01: 21300130
+      Seraph_Hero_Idle_north_02: 21300132
+      Seraph_Hero_Idle_north_03: 21300134
+      Seraph_Hero_Idle_north_04: 21300136
+      Seraph_Hero_Idle_north_05: 21300138
+      Seraph_Hero_Idle_north_06: 21300140
+      Seraph_Hero_Idle_north_07: 21300142
+      Seraph_Hero_Idle_north_08: 21300144
+      Seraph_Hero_Idle_north_09: 21300146
+      Seraph_Hero_Idle_north_10: 21300148
+      Seraph_Hero_Idle_north_11: 21300150
+      Seraph_Hero_Idle_north_12: 21300152
+      Seraph_Hero_Idle_north_13: 21300154
+      Seraph_Hero_Idle_north_14: 21300156
+      Seraph_Hero_Idle_north_15: 21300158
+      Seraph_Hero_Idle_north-west_00: 21300160
+      Seraph_Hero_Idle_north-west_01: 21300162
+      Seraph_Hero_Idle_north-west_02: 21300164
+      Seraph_Hero_Idle_north-west_03: 21300166
+      Seraph_Hero_Idle_north-west_04: 21300168
+      Seraph_Hero_Idle_north-west_05: 21300170
+      Seraph_Hero_Idle_north-west_06: 21300172
+      Seraph_Hero_Idle_north-west_07: 21300174
+      Seraph_Hero_Idle_north-west_08: 21300176
+      Seraph_Hero_Idle_north-west_09: 21300178
+      Seraph_Hero_Idle_north-west_10: 21300180
+      Seraph_Hero_Idle_north-west_11: 21300182
+      Seraph_Hero_Idle_north-west_12: 21300184
+      Seraph_Hero_Idle_north-west_13: 21300186
+      Seraph_Hero_Idle_north-west_14: 21300188
+      Seraph_Hero_Idle_north-west_15: 21300190
+      Seraph_Hero_Idle_west_00: 21300192
+      Seraph_Hero_Idle_west_01: 21300194
+      Seraph_Hero_Idle_west_02: 21300196
+      Seraph_Hero_Idle_west_03: 21300198
+      Seraph_Hero_Idle_west_04: 21300200
+      Seraph_Hero_Idle_west_05: 21300202
+      Seraph_Hero_Idle_west_06: 21300204
+      Seraph_Hero_Idle_west_07: 21300206
+      Seraph_Hero_Idle_west_08: 21300208
+      Seraph_Hero_Idle_west_09: 21300210
+      Seraph_Hero_Idle_west_10: 21300212
+      Seraph_Hero_Idle_west_11: 21300214
+      Seraph_Hero_Idle_west_12: 21300216
+      Seraph_Hero_Idle_west_13: 21300218
+      Seraph_Hero_Idle_west_14: 21300220
+      Seraph_Hero_Idle_west_15: 21300222
+      Seraph_Hero_Idle_south-west_00: 21300224
+      Seraph_Hero_Idle_south-west_01: 21300226
+      Seraph_Hero_Idle_south-west_02: 21300228
+      Seraph_Hero_Idle_south-west_03: 21300230
+      Seraph_Hero_Idle_south-west_04: 21300232
+      Seraph_Hero_Idle_south-west_05: 21300234
+      Seraph_Hero_Idle_south-west_06: 21300236
+      Seraph_Hero_Idle_south-west_07: 21300238
+      Seraph_Hero_Idle_south-west_08: 21300240
+      Seraph_Hero_Idle_south-west_09: 21300242
+      Seraph_Hero_Idle_south-west_10: 21300244
+      Seraph_Hero_Idle_south-west_11: 21300246
+      Seraph_Hero_Idle_south-west_12: 21300248
+      Seraph_Hero_Idle_south-west_13: 21300250
+      Seraph_Hero_Idle_south-west_14: 21300252
+      Seraph_Hero_Idle_south-west_15: 21300254
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

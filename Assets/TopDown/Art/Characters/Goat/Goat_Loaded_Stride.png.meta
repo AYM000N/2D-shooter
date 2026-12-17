@@ -1,0 +1,2134 @@
+fileFormatVersion: 2
+guid: 5faadce0dd8f0b65189b9a55e7aec2d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Goat_Loaded_Stride_south_00
+  - first:
+      213: 21300002
+    second: Goat_Loaded_Stride_south_01
+  - first:
+      213: 21300004
+    second: Goat_Loaded_Stride_south_02
+  - first:
+      213: 21300006
+    second: Goat_Loaded_Stride_south_03
+  - first:
+      213: 21300008
+    second: Goat_Loaded_Stride_south_04
+  - first:
+      213: 21300010
+    second: Goat_Loaded_Stride_south_05
+  - first:
+      213: 21300012
+    second: Goat_Loaded_Stride_south_06
+  - first:
+      213: 21300014
+    second: Goat_Loaded_Stride_south_07
+  - first:
+      213: 21300016
+    second: Goat_Loaded_Stride_south_08
+  - first:
+      213: 21300018
+    second: Goat_Loaded_Stride_south_09
+  - first:
+      213: 21300020
+    second: Goat_Loaded_Stride_south_10
+  - first:
+      213: 21300022
+    second: Goat_Loaded_Stride_south_11
+  - first:
+      213: 21300024
+    second: Goat_Loaded_Stride_south_12
+  - first:
+      213: 21300026
+    second: Goat_Loaded_Stride_south-east_00
+  - first:
+      213: 21300028
+    second: Goat_Loaded_Stride_south-east_01
+  - first:
+      213: 21300030
+    second: Goat_Loaded_Stride_south-east_02
+  - first:
+      213: 21300032
+    second: Goat_Loaded_Stride_south-east_03
+  - first:
+      213: 21300034
+    second: Goat_Loaded_Stride_south-east_04
+  - first:
+      213: 21300036
+    second: Goat_Loaded_Stride_south-east_05
+  - first:
+      213: 21300038
+    second: Goat_Loaded_Stride_south-east_06
+  - first:
+      213: 21300040
+    second: Goat_Loaded_Stride_south-east_07
+  - first:
+      213: 21300042
+    second: Goat_Loaded_Stride_east_00
+  - first:
+      213: 21300044
+    second: Goat_Loaded_Stride_east_01
+  - first:
+      213: 21300046
+    second: Goat_Loaded_Stride_east_02
+  - first:
+      213: 21300048
+    second: Goat_Loaded_Stride_east_03
+  - first:
+      213: 21300050
+    second: Goat_Loaded_Stride_east_04
+  - first:
+      213: 21300052
+    second: Goat_Loaded_Stride_east_05
+  - first:
+      213: 21300054
+    second: Goat_Loaded_Stride_east_06
+  - first:
+      213: 21300056
+    second: Goat_Loaded_Stride_east_07
+  - first:
+      213: 21300058
+    second: Goat_Loaded_Stride_east_08
+  - first:
+      213: 21300060
+    second: Goat_Loaded_Stride_east_09
+  - first:
+      213: 21300062
+    second: Goat_Loaded_Stride_east_10
+  - first:
+      213: 21300064
+    second: Goat_Loaded_Stride_east_11
+  - first:
+      213: 21300066
+    second: Goat_Loaded_Stride_east_12
+  - first:
+      213: 21300068
+    second: Goat_Loaded_Stride_north-east_00
+  - first:
+      213: 21300070
+    second: Goat_Loaded_Stride_north-east_01
+  - first:
+      213: 21300072
+    second: Goat_Loaded_Stride_north-east_02
+  - first:
+      213: 21300074
+    second: Goat_Loaded_Stride_north-east_03
+  - first:
+      213: 21300076
+    second: Goat_Loaded_Stride_north-east_04
+  - first:
+      213: 21300078
+    second: Goat_Loaded_Stride_north-east_05
+  - first:
+      213: 21300080
+    second: Goat_Loaded_Stride_north-east_06
+  - first:
+      213: 21300082
+    second: Goat_Loaded_Stride_north-east_07
+  - first:
+      213: 21300084
+    second: Goat_Loaded_Stride_north_00
+  - first:
+      213: 21300086
+    second: Goat_Loaded_Stride_north_01
+  - first:
+      213: 21300088
+    second: Goat_Loaded_Stride_north_02
+  - first:
+      213: 21300090
+    second: Goat_Loaded_Stride_north_03
+  - first:
+      213: 21300092
+    second: Goat_Loaded_Stride_north_04
+  - first:
+      213: 21300094
+    second: Goat_Loaded_Stride_north_05
+  - first:
+      213: 21300096
+    second: Goat_Loaded_Stride_north_06
+  - first:
+      213: 21300098
+    second: Goat_Loaded_Stride_north_07
+  - first:
+      213: 21300100
+    second: Goat_Loaded_Stride_north-west_00
+  - first:
+      213: 21300102
+    second: Goat_Loaded_Stride_north-west_01
+  - first:
+      213: 21300104
+    second: Goat_Loaded_Stride_north-west_02
+  - first:
+      213: 21300106
+    second: Goat_Loaded_Stride_north-west_03
+  - first:
+      213: 21300108
+    second: Goat_Loaded_Stride_north-west_04
+  - first:
+      213: 21300110
+    second: Goat_Loaded_Stride_north-west_05
+  - first:
+      213: 21300112
+    second: Goat_Loaded_Stride_north-west_06
+  - first:
+      213: 21300114
+    second: Goat_Loaded_Stride_north-west_07
+  - first:
+      213: 21300116
+    second: Goat_Loaded_Stride_west_00
+  - first:
+      213: 21300118
+    second: Goat_Loaded_Stride_west_01
+  - first:
+      213: 21300120
+    second: Goat_Loaded_Stride_west_02
+  - first:
+      213: 21300122
+    second: Goat_Loaded_Stride_west_03
+  - first:
+      213: 21300124
+    second: Goat_Loaded_Stride_west_04
+  - first:
+      213: 21300126
+    second: Goat_Loaded_Stride_west_05
+  - first:
+      213: 21300128
+    second: Goat_Loaded_Stride_west_06
+  - first:
+      213: 21300130
+    second: Goat_Loaded_Stride_west_07
+  - first:
+      213: 21300132
+    second: Goat_Loaded_Stride_west_08
+  - first:
+      213: 21300134
+    second: Goat_Loaded_Stride_west_09
+  - first:
+      213: 21300136
+    second: Goat_Loaded_Stride_west_10
+  - first:
+      213: 21300138
+    second: Goat_Loaded_Stride_west_11
+  - first:
+      213: 21300140
+    second: Goat_Loaded_Stride_west_12
+  - first:
+      213: 21300142
+    second: Goat_Loaded_Stride_south-west_00
+  - first:
+      213: 21300144
+    second: Goat_Loaded_Stride_south-west_01
+  - first:
+      213: 21300146
+    second: Goat_Loaded_Stride_south-west_02
+  - first:
+      213: 21300148
+    second: Goat_Loaded_Stride_south-west_03
+  - first:
+      213: 21300150
+    second: Goat_Loaded_Stride_south-west_04
+  - first:
+      213: 21300152
+    second: Goat_Loaded_Stride_south-west_05
+  - first:
+      213: 21300154
+    second: Goat_Loaded_Stride_south-west_06
+  - first:
+      213: 21300156
+    second: Goat_Loaded_Stride_south-west_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 252d231c06cf30cfbb1ea78bb4009d67
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed93532687b83734aecf0cc51f07c84
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a0aa2d1fd71af1824ed6260a42c312
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1652ef49f14de4c6c72762214f3f7b6f
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67355227f6d1a0deef2b433a079f8356
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1291d8aba7f9a88d7e780bafe956e222
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e61dce7c9121fb8d32ff9fa02e67d1d
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6fe4b9e3f8cc15507f425f79e33854
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_08
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b422037a1cc22fd0dc8c434ff1f53d8
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_09
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df9575568989e69bc276807367b7aa9
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_10
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30fecc707b4867ecc52825f35dafe7e7
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_11
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b99afac8c601f831306c1e91c52faf9
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south_12
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1036
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07cc84ee621a47017e0ea2e668b42d8d
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c5a9a868d77589028985819ebbb7dd5
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2b8ca61fb6d6e4ca27ec58a29f4fb0
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c9067af4701d450ed6de6fec874d766
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733969d041266796f05924c755302111
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca9d51071fa0aa0dcbbcec2aa4a21a3
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e96e532a7bf7732edfdbf582e8d5414
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478e01964d20e66ea6b70bc132ce2db9
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 888
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9994e06606e574577f8d3fb4c5dcdebe
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b90e6e1ec9d246b4c00db0912c51bbf
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a44415f9434ca54d281b153fae592af2
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf50c784c16cebf3e1600fdcda27602a
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 103b1c68935a5a73084856b995dc0c09
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 698b1b561115dfa9728d3f74221681cf
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b87937d5b765f3c5c0a6d4e431e363
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c21d91a407f6702623c21d8ea7b0680
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdcb08e31a22621b26328bb4538e4459
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_08
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b45ca129729aadb7b9c384118dddd7c
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_09
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d070d1510ee8b552085e5905a799d66
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_10
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee10919cbfacca9c2d261710f6d85e9
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_11
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db446484594ec106d37bce7dc9c97a9
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_east_12
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 740
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6abefedacafd467f0b2278b958723a
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf6d1d95f02c4eb19b8261da9492d7a
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17be05ecc09f59a1876b9ba9061b552c
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6d437514bfedd56e40ff829b63e56c
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60173a7e42e6a33646a200e6f50add32
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdb88f4f129e40a8da59956666646ff6
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cccabc937a252572d75521c3f70aabb5
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ef801513abcf522250b23c6010fdba
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 592
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39baa3c09006a616c0bc8183f479b44
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d629fdabf18020114c49d9de386aace6
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c875839b71adc9b00cf82728ac79ec7
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2042b8295dca5421a9e086307071781
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7628efe437ed7b6fcee228515ea458a7
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4b2cee681b1b793394687a468eb489c
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6fbe157c586e23601dc54a2ba68a644
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb896defeb00f284663d53130500215d
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 444
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8cb1f622c5f086ad055f67b596cb8b
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1850424e8b9c5d5a0cbc7548f4cc405
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d49011747d831f56f9ca5f3a1787b008
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2e6c261184afd9ef71a693a8411892b
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb329f140d0ac9ed4aeeb947b8191cb9
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd76b87f3bb62bb3f62259caff9a8cf
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba2b165b7caf78cdbd61bec348a6fc41
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ee88b5ac537b16991b89d8fb3d7c1f
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 296
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730a29efe561fc2b86e559edca0ec22f
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2fd164a1f6198a702b86317712c7de
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea0502bb1a865f3fa74f4db7b2089c3
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3269eb7c46b1740e3d3b8dc624ee3bb1
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b7b665900256aa69863a5c88dd7db9
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1502c2994e44b2f8349f791b860b5b3d
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2980cc25f8a18a45a637745439e1c75b
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7bdfd9687c07a96928a01381affc88c
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec08b5819e3cdb5e81369e8bb24eb57
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_08
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f24deba10e732a8ee6dba18f56f4c98
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_09
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a5220dc1be4abba8ccf4e48a2ee9b8
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_10
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7bb323d476408bf85a71b84b8d15a3d
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_11
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a2af28fa41a93494df19004948c7bb
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_west_12
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 148
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8787dafb584b5f0cb7f0a2e1f59e11a5
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b888114cd44aaad28c3b4416187cb739
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056bd3463dc136a363d8365eef11966e
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6409f0570e7bf8ba8c3404f9ed401c3c
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e3689f1005bc50f9eccdf4105f0e45
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9349474b7b8da944758d25b07d4e6876
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff50dbfe5165aec544762ade57a1ed73
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e58972da6e6816c825f585043adfb9
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Loaded_Stride_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 0
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e1964cdf6fb419f0e7b24d9ea5d7852
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f57756df2f374b16eb938ec7ca102407
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Goat_Loaded_Stride_south_00: 21300000
+      Goat_Loaded_Stride_south_01: 21300002
+      Goat_Loaded_Stride_south_02: 21300004
+      Goat_Loaded_Stride_south_03: 21300006
+      Goat_Loaded_Stride_south_04: 21300008
+      Goat_Loaded_Stride_south_05: 21300010
+      Goat_Loaded_Stride_south_06: 21300012
+      Goat_Loaded_Stride_south_07: 21300014
+      Goat_Loaded_Stride_south_08: 21300016
+      Goat_Loaded_Stride_south_09: 21300018
+      Goat_Loaded_Stride_south_10: 21300020
+      Goat_Loaded_Stride_south_11: 21300022
+      Goat_Loaded_Stride_south_12: 21300024
+      Goat_Loaded_Stride_south-east_00: 21300026
+      Goat_Loaded_Stride_south-east_01: 21300028
+      Goat_Loaded_Stride_south-east_02: 21300030
+      Goat_Loaded_Stride_south-east_03: 21300032
+      Goat_Loaded_Stride_south-east_04: 21300034
+      Goat_Loaded_Stride_south-east_05: 21300036
+      Goat_Loaded_Stride_south-east_06: 21300038
+      Goat_Loaded_Stride_south-east_07: 21300040
+      Goat_Loaded_Stride_east_00: 21300042
+      Goat_Loaded_Stride_east_01: 21300044
+      Goat_Loaded_Stride_east_02: 21300046
+      Goat_Loaded_Stride_east_03: 21300048
+      Goat_Loaded_Stride_east_04: 21300050
+      Goat_Loaded_Stride_east_05: 21300052
+      Goat_Loaded_Stride_east_06: 21300054
+      Goat_Loaded_Stride_east_07: 21300056
+      Goat_Loaded_Stride_east_08: 21300058
+      Goat_Loaded_Stride_east_09: 21300060
+      Goat_Loaded_Stride_east_10: 21300062
+      Goat_Loaded_Stride_east_11: 21300064
+      Goat_Loaded_Stride_east_12: 21300066
+      Goat_Loaded_Stride_north-east_00: 21300068
+      Goat_Loaded_Stride_north-east_01: 21300070
+      Goat_Loaded_Stride_north-east_02: 21300072
+      Goat_Loaded_Stride_north-east_03: 21300074
+      Goat_Loaded_Stride_north-east_04: 21300076
+      Goat_Loaded_Stride_north-east_05: 21300078
+      Goat_Loaded_Stride_north-east_06: 21300080
+      Goat_Loaded_Stride_north-east_07: 21300082
+      Goat_Loaded_Stride_north_00: 21300084
+      Goat_Loaded_Stride_north_01: 21300086
+      Goat_Loaded_Stride_north_02: 21300088
+      Goat_Loaded_Stride_north_03: 21300090
+      Goat_Loaded_Stride_north_04: 21300092
+      Goat_Loaded_Stride_north_05: 21300094
+      Goat_Loaded_Stride_north_06: 21300096
+      Goat_Loaded_Stride_north_07: 21300098
+      Goat_Loaded_Stride_north-west_00: 21300100
+      Goat_Loaded_Stride_north-west_01: 21300102
+      Goat_Loaded_Stride_north-west_02: 21300104
+      Goat_Loaded_Stride_north-west_03: 21300106
+      Goat_Loaded_Stride_north-west_04: 21300108
+      Goat_Loaded_Stride_north-west_05: 21300110
+      Goat_Loaded_Stride_north-west_06: 21300112
+      Goat_Loaded_Stride_north-west_07: 21300114
+      Goat_Loaded_Stride_west_00: 21300116
+      Goat_Loaded_Stride_west_01: 21300118
+      Goat_Loaded_Stride_west_02: 21300120
+      Goat_Loaded_Stride_west_03: 21300122
+      Goat_Loaded_Stride_west_04: 21300124
+      Goat_Loaded_Stride_west_05: 21300126
+      Goat_Loaded_Stride_west_06: 21300128
+      Goat_Loaded_Stride_west_07: 21300130
+      Goat_Loaded_Stride_west_08: 21300132
+      Goat_Loaded_Stride_west_09: 21300134
+      Goat_Loaded_Stride_west_10: 21300136
+      Goat_Loaded_Stride_west_11: 21300138
+      Goat_Loaded_Stride_west_12: 21300140
+      Goat_Loaded_Stride_south-west_00: 21300142
+      Goat_Loaded_Stride_south-west_01: 21300144
+      Goat_Loaded_Stride_south-west_02: 21300146
+      Goat_Loaded_Stride_south-west_03: 21300148
+      Goat_Loaded_Stride_south-west_04: 21300150
+      Goat_Loaded_Stride_south-west_05: 21300152
+      Goat_Loaded_Stride_south-west_06: 21300154
+      Goat_Loaded_Stride_south-west_07: 21300156
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -3,7 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using DimensionalDeveloper.TankBuilder.Controllers;
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
 
 namespace DimensionalDeveloper.TankBuilder.Utility
 {
@@ -567,13 +569,17 @@ namespace DimensionalDeveloper.TankBuilder.Utility
             {
                 cameraController.tankController = tankController;
                 tankController.camera = cameraController.Camera;
+#if UNITY_EDITOR
                 EditorUtility.SetDirty(cameraController);
+#endif
             }
             
             // Rename the tank.
             transform.name = "Player Tank";
             
+#if UNITY_EDITOR
             EditorUtility.SetDirty(tankController);
+#endif
             print("Tank Builder: Movement system added.");
         }
         
@@ -592,7 +598,9 @@ namespace DimensionalDeveloper.TankBuilder.Utility
 
             weaponController.CreateWeapons(GetFirePoints());
             
+#if UNITY_EDITOR
             EditorUtility.SetDirty(weaponController);
+#endif
             print("Tank Builder: Weapon system added.");
         }
         
@@ -625,8 +633,10 @@ namespace DimensionalDeveloper.TankBuilder.Utility
             
             cameraGameObject.AddComponent<AudioListener>();
             
+#if UNITY_EDITOR
             EditorUtility.SetDirty(tankController);
             EditorUtility.SetDirty(cameraController);
+#endif
             
             if(cameraController.CameraTransform != null) print("Tank Builder: Camera system added.");
         }

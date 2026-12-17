@@ -1,0 +1,1759 @@
+fileFormatVersion: 2
+guid: 48978cf42df59f81facd71f455dca930
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Seraph_Hero_Walk_south_00
+  - first:
+      213: 21300002
+    second: Seraph_Hero_Walk_south_01
+  - first:
+      213: 21300004
+    second: Seraph_Hero_Walk_south_02
+  - first:
+      213: 21300006
+    second: Seraph_Hero_Walk_south_03
+  - first:
+      213: 21300008
+    second: Seraph_Hero_Walk_south_04
+  - first:
+      213: 21300010
+    second: Seraph_Hero_Walk_south_05
+  - first:
+      213: 21300012
+    second: Seraph_Hero_Walk_south_06
+  - first:
+      213: 21300014
+    second: Seraph_Hero_Walk_south_07
+  - first:
+      213: 21300016
+    second: Seraph_Hero_Walk_south-east_00
+  - first:
+      213: 21300018
+    second: Seraph_Hero_Walk_south-east_01
+  - first:
+      213: 21300020
+    second: Seraph_Hero_Walk_south-east_02
+  - first:
+      213: 21300022
+    second: Seraph_Hero_Walk_south-east_03
+  - first:
+      213: 21300024
+    second: Seraph_Hero_Walk_south-east_04
+  - first:
+      213: 21300026
+    second: Seraph_Hero_Walk_south-east_05
+  - first:
+      213: 21300028
+    second: Seraph_Hero_Walk_south-east_06
+  - first:
+      213: 21300030
+    second: Seraph_Hero_Walk_south-east_07
+  - first:
+      213: 21300032
+    second: Seraph_Hero_Walk_east_00
+  - first:
+      213: 21300034
+    second: Seraph_Hero_Walk_east_01
+  - first:
+      213: 21300036
+    second: Seraph_Hero_Walk_east_02
+  - first:
+      213: 21300038
+    second: Seraph_Hero_Walk_east_03
+  - first:
+      213: 21300040
+    second: Seraph_Hero_Walk_east_04
+  - first:
+      213: 21300042
+    second: Seraph_Hero_Walk_east_05
+  - first:
+      213: 21300044
+    second: Seraph_Hero_Walk_east_06
+  - first:
+      213: 21300046
+    second: Seraph_Hero_Walk_east_07
+  - first:
+      213: 21300048
+    second: Seraph_Hero_Walk_north-east_00
+  - first:
+      213: 21300050
+    second: Seraph_Hero_Walk_north-east_01
+  - first:
+      213: 21300052
+    second: Seraph_Hero_Walk_north-east_02
+  - first:
+      213: 21300054
+    second: Seraph_Hero_Walk_north-east_03
+  - first:
+      213: 21300056
+    second: Seraph_Hero_Walk_north-east_04
+  - first:
+      213: 21300058
+    second: Seraph_Hero_Walk_north-east_05
+  - first:
+      213: 21300060
+    second: Seraph_Hero_Walk_north-east_06
+  - first:
+      213: 21300062
+    second: Seraph_Hero_Walk_north-east_07
+  - first:
+      213: 21300064
+    second: Seraph_Hero_Walk_north_00
+  - first:
+      213: 21300066
+    second: Seraph_Hero_Walk_north_01
+  - first:
+      213: 21300068
+    second: Seraph_Hero_Walk_north_02
+  - first:
+      213: 21300070
+    second: Seraph_Hero_Walk_north_03
+  - first:
+      213: 21300072
+    second: Seraph_Hero_Walk_north_04
+  - first:
+      213: 21300074
+    second: Seraph_Hero_Walk_north_05
+  - first:
+      213: 21300076
+    second: Seraph_Hero_Walk_north_06
+  - first:
+      213: 21300078
+    second: Seraph_Hero_Walk_north_07
+  - first:
+      213: 21300080
+    second: Seraph_Hero_Walk_north-west_00
+  - first:
+      213: 21300082
+    second: Seraph_Hero_Walk_north-west_01
+  - first:
+      213: 21300084
+    second: Seraph_Hero_Walk_north-west_02
+  - first:
+      213: 21300086
+    second: Seraph_Hero_Walk_north-west_03
+  - first:
+      213: 21300088
+    second: Seraph_Hero_Walk_north-west_04
+  - first:
+      213: 21300090
+    second: Seraph_Hero_Walk_north-west_05
+  - first:
+      213: 21300092
+    second: Seraph_Hero_Walk_north-west_06
+  - first:
+      213: 21300094
+    second: Seraph_Hero_Walk_north-west_07
+  - first:
+      213: 21300096
+    second: Seraph_Hero_Walk_west_00
+  - first:
+      213: 21300098
+    second: Seraph_Hero_Walk_west_01
+  - first:
+      213: 21300100
+    second: Seraph_Hero_Walk_west_02
+  - first:
+      213: 21300102
+    second: Seraph_Hero_Walk_west_03
+  - first:
+      213: 21300104
+    second: Seraph_Hero_Walk_west_04
+  - first:
+      213: 21300106
+    second: Seraph_Hero_Walk_west_05
+  - first:
+      213: 21300108
+    second: Seraph_Hero_Walk_west_06
+  - first:
+      213: 21300110
+    second: Seraph_Hero_Walk_west_07
+  - first:
+      213: 21300112
+    second: Seraph_Hero_Walk_south-west_00
+  - first:
+      213: 21300114
+    second: Seraph_Hero_Walk_south-west_01
+  - first:
+      213: 21300116
+    second: Seraph_Hero_Walk_south-west_02
+  - first:
+      213: 21300118
+    second: Seraph_Hero_Walk_south-west_03
+  - first:
+      213: 21300120
+    second: Seraph_Hero_Walk_south-west_04
+  - first:
+      213: 21300122
+    second: Seraph_Hero_Walk_south-west_05
+  - first:
+      213: 21300124
+    second: Seraph_Hero_Walk_south-west_06
+  - first:
+      213: 21300126
+    second: Seraph_Hero_Walk_south-west_07
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e94d70df27aa121848d1bd2b4e03ed15
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c9f618d115fd68734e4a37bd24be579
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e92e4dace49ab518097c8cdcf20549
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbd1ac3db2d8e3cb03038899de27812
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6432588a7034c42b104171a17a4883b5
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d995ec24e6c2b7e75bc0c5a8f024a75a
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d640011d1a9383b8007bae9e8aece4
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 952
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea0027d8e9c632b736dc9b52724c11c
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42da077c8beba8c99de041a9a26e4601
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93916f6468abc454956084d796034ce2
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3720785a10493913888a6efcf4103eb5
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 531770dd93f89145a6f0c71579eebd74
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1965280cbc1fd4b04942faba36b1d2
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d86adca595a77e06bd2e3d6290ab1da
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f6b943c78939faeeab65d18452213e
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 816
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8b9fe0dce41d2a5372b29d1de33721
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2089456a5e32237f7c10e5d53a2a875b
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac69b588dbffd55dc169fce350b18e6
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c23dec3ef5b76556cefd8238a4ef998
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4692112a350a614341f7a00b6ea52a10
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad34abed0e34eecbc886ae5a3ad33b9c
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 880a47aa8e5065ba428b37de8e37954e
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d85868e64cb57d0d94614db833867679
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_east_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 680
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d087e0bc55b8a977bd4c843192c2d492
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf4d6e092df1903e11f63a51bcd1b28
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587540b87b49a4c57425efa56dd13f47
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397f25993d3b26a23744ee7550ffe4c8
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b02d1c7ecfc2dcc0423b1ad2bf3708e
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3caac0e5e631b3679b684d75ad0ea1a
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2682cbcb0e62173e70a73d86f7ba48
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74281c5665f8b3807baf133fee96b962
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 544
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b5909eb8b4cb9b8412d126ee9e229ae
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ddd0b986124c8e253712a7f0c725eaa
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57bef4849d9568e6530482d0fc9c0317
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69dd3f282c0b84b692ea4e82ed5ae2ba
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11a9aaea8bcb65038d1e6ab0dae1896
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb853453b1839b31042e14d09449beb
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16cced161d13f7189363334ceb18024
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d81054962a410f4bbbff9d06baab9b1
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 408
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d2c89ab1d594e5b66e9f792666839c
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63097a8d94a4ed8fe157afe213c10c11
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7918059995c7151cf2fb568416636327
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9663dde6bb2b8228d31b79fb1d14f7
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 745d8fb6c9ed89105c34803e6a822081
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7366bb12d9a8d3a52a2e1bb8950ca31c
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a463c17f6d3249eba6cab98b550a46aa
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917fe7def09d87d2af45d35827ccc73a
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 272
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c106a3160fbf2212e854182c3f5b0299
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6a7780a2d917afea150bf3d4922ca7
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f0b27b815d3dc51bbe11564b9dfd52c
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98b5a7f9b8675efe7135ff491ccb863
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12111c3dea69edcc06dbbb58935a2601
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 394969b5817e31639a97c9b578e815ae
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59929100ac01153e3f86e0ca50a7b91c
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ee05bab7c99f52ac038841b97ab2ce
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_west_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 136
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f92e906ea563cd04bb19b77c1e595f77
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10637051361c1675b4780329da813c89
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47c99c783d702ab20a06dedad804f1b
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2d5d4fcbc366714403724b93c4ecfa
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0901dc21a4c8e5a44d3901d8592fe75b
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a23fbed2f6cf145e1dac4dd82eec7fbb
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f93f81cedeab28cfefe7732393245bbd
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c15c62c86981103dca8cfd4030f22ae3
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Seraph_Hero_Walk_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05555f3b99be0c1efdf1e1a81bced8bf
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: df57a8426f76340fc8abaf99d872e217
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Seraph_Hero_Walk_south_00: 21300000
+      Seraph_Hero_Walk_south_01: 21300002
+      Seraph_Hero_Walk_south_02: 21300004
+      Seraph_Hero_Walk_south_03: 21300006
+      Seraph_Hero_Walk_south_04: 21300008
+      Seraph_Hero_Walk_south_05: 21300010
+      Seraph_Hero_Walk_south_06: 21300012
+      Seraph_Hero_Walk_south_07: 21300014
+      Seraph_Hero_Walk_south-east_00: 21300016
+      Seraph_Hero_Walk_south-east_01: 21300018
+      Seraph_Hero_Walk_south-east_02: 21300020
+      Seraph_Hero_Walk_south-east_03: 21300022
+      Seraph_Hero_Walk_south-east_04: 21300024
+      Seraph_Hero_Walk_south-east_05: 21300026
+      Seraph_Hero_Walk_south-east_06: 21300028
+      Seraph_Hero_Walk_south-east_07: 21300030
+      Seraph_Hero_Walk_east_00: 21300032
+      Seraph_Hero_Walk_east_01: 21300034
+      Seraph_Hero_Walk_east_02: 21300036
+      Seraph_Hero_Walk_east_03: 21300038
+      Seraph_Hero_Walk_east_04: 21300040
+      Seraph_Hero_Walk_east_05: 21300042
+      Seraph_Hero_Walk_east_06: 21300044
+      Seraph_Hero_Walk_east_07: 21300046
+      Seraph_Hero_Walk_north-east_00: 21300048
+      Seraph_Hero_Walk_north-east_01: 21300050
+      Seraph_Hero_Walk_north-east_02: 21300052
+      Seraph_Hero_Walk_north-east_03: 21300054
+      Seraph_Hero_Walk_north-east_04: 21300056
+      Seraph_Hero_Walk_north-east_05: 21300058
+      Seraph_Hero_Walk_north-east_06: 21300060
+      Seraph_Hero_Walk_north-east_07: 21300062
+      Seraph_Hero_Walk_north_00: 21300064
+      Seraph_Hero_Walk_north_01: 21300066
+      Seraph_Hero_Walk_north_02: 21300068
+      Seraph_Hero_Walk_north_03: 21300070
+      Seraph_Hero_Walk_north_04: 21300072
+      Seraph_Hero_Walk_north_05: 21300074
+      Seraph_Hero_Walk_north_06: 21300076
+      Seraph_Hero_Walk_north_07: 21300078
+      Seraph_Hero_Walk_north-west_00: 21300080
+      Seraph_Hero_Walk_north-west_01: 21300082
+      Seraph_Hero_Walk_north-west_02: 21300084
+      Seraph_Hero_Walk_north-west_03: 21300086
+      Seraph_Hero_Walk_north-west_04: 21300088
+      Seraph_Hero_Walk_north-west_05: 21300090
+      Seraph_Hero_Walk_north-west_06: 21300092
+      Seraph_Hero_Walk_north-west_07: 21300094
+      Seraph_Hero_Walk_west_00: 21300096
+      Seraph_Hero_Walk_west_01: 21300098
+      Seraph_Hero_Walk_west_02: 21300100
+      Seraph_Hero_Walk_west_03: 21300102
+      Seraph_Hero_Walk_west_04: 21300104
+      Seraph_Hero_Walk_west_05: 21300106
+      Seraph_Hero_Walk_west_06: 21300108
+      Seraph_Hero_Walk_west_07: 21300110
+      Seraph_Hero_Walk_south-west_00: 21300112
+      Seraph_Hero_Walk_south-west_01: 21300114
+      Seraph_Hero_Walk_south-west_02: 21300116
+      Seraph_Hero_Walk_south-west_03: 21300118
+      Seraph_Hero_Walk_south-west_04: 21300120
+      Seraph_Hero_Walk_south-west_05: 21300122
+      Seraph_Hero_Walk_south-west_06: 21300124
+      Seraph_Hero_Walk_south-west_07: 21300126
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2909 @@
+fileFormatVersion: 2
+guid: a44bedad965e8a3abb85235425c0342a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Goat_Unloaded_Idle_south_00
+  - first:
+      213: 21300002
+    second: Goat_Unloaded_Idle_south_01
+  - first:
+      213: 21300004
+    second: Goat_Unloaded_Idle_south_02
+  - first:
+      213: 21300006
+    second: Goat_Unloaded_Idle_south_03
+  - first:
+      213: 21300008
+    second: Goat_Unloaded_Idle_south_04
+  - first:
+      213: 21300010
+    second: Goat_Unloaded_Idle_south_05
+  - first:
+      213: 21300012
+    second: Goat_Unloaded_Idle_south_06
+  - first:
+      213: 21300014
+    second: Goat_Unloaded_Idle_south_07
+  - first:
+      213: 21300016
+    second: Goat_Unloaded_Idle_south_08
+  - first:
+      213: 21300018
+    second: Goat_Unloaded_Idle_south_09
+  - first:
+      213: 21300020
+    second: Goat_Unloaded_Idle_south_10
+  - first:
+      213: 21300022
+    second: Goat_Unloaded_Idle_south-east_00
+  - first:
+      213: 21300024
+    second: Goat_Unloaded_Idle_south-east_01
+  - first:
+      213: 21300026
+    second: Goat_Unloaded_Idle_south-east_02
+  - first:
+      213: 21300028
+    second: Goat_Unloaded_Idle_south-east_03
+  - first:
+      213: 21300030
+    second: Goat_Unloaded_Idle_south-east_04
+  - first:
+      213: 21300032
+    second: Goat_Unloaded_Idle_south-east_05
+  - first:
+      213: 21300034
+    second: Goat_Unloaded_Idle_south-east_06
+  - first:
+      213: 21300036
+    second: Goat_Unloaded_Idle_south-east_07
+  - first:
+      213: 21300038
+    second: Goat_Unloaded_Idle_south-east_08
+  - first:
+      213: 21300040
+    second: Goat_Unloaded_Idle_south-east_09
+  - first:
+      213: 21300042
+    second: Goat_Unloaded_Idle_south-east_10
+  - first:
+      213: 21300044
+    second: Goat_Unloaded_Idle_south-east_11
+  - first:
+      213: 21300046
+    second: Goat_Unloaded_Idle_south-east_12
+  - first:
+      213: 21300048
+    second: Goat_Unloaded_Idle_south-east_13
+  - first:
+      213: 21300050
+    second: Goat_Unloaded_Idle_south-east_14
+  - first:
+      213: 21300052
+    second: Goat_Unloaded_Idle_south-east_15
+  - first:
+      213: 21300054
+    second: Goat_Unloaded_Idle_south-east_16
+  - first:
+      213: 21300056
+    second: Goat_Unloaded_Idle_south-east_17
+  - first:
+      213: 21300058
+    second: Goat_Unloaded_Idle_south-east_18
+  - first:
+      213: 21300060
+    second: Goat_Unloaded_Idle_east_00
+  - first:
+      213: 21300062
+    second: Goat_Unloaded_Idle_east_01
+  - first:
+      213: 21300064
+    second: Goat_Unloaded_Idle_east_02
+  - first:
+      213: 21300066
+    second: Goat_Unloaded_Idle_east_03
+  - first:
+      213: 21300068
+    second: Goat_Unloaded_Idle_east_04
+  - first:
+      213: 21300070
+    second: Goat_Unloaded_Idle_east_05
+  - first:
+      213: 21300072
+    second: Goat_Unloaded_Idle_east_06
+  - first:
+      213: 21300074
+    second: Goat_Unloaded_Idle_east_07
+  - first:
+      213: 21300076
+    second: Goat_Unloaded_Idle_east_08
+  - first:
+      213: 21300078
+    second: Goat_Unloaded_Idle_east_09
+  - first:
+      213: 21300080
+    second: Goat_Unloaded_Idle_east_10
+  - first:
+      213: 21300082
+    second: Goat_Unloaded_Idle_east_11
+  - first:
+      213: 21300084
+    second: Goat_Unloaded_Idle_north-east_00
+  - first:
+      213: 21300086
+    second: Goat_Unloaded_Idle_north-east_01
+  - first:
+      213: 21300088
+    second: Goat_Unloaded_Idle_north-east_02
+  - first:
+      213: 21300090
+    second: Goat_Unloaded_Idle_north-east_03
+  - first:
+      213: 21300092
+    second: Goat_Unloaded_Idle_north-east_04
+  - first:
+      213: 21300094
+    second: Goat_Unloaded_Idle_north-east_05
+  - first:
+      213: 21300096
+    second: Goat_Unloaded_Idle_north-east_06
+  - first:
+      213: 21300098
+    second: Goat_Unloaded_Idle_north-east_07
+  - first:
+      213: 21300100
+    second: Goat_Unloaded_Idle_north_00
+  - first:
+      213: 21300102
+    second: Goat_Unloaded_Idle_north_01
+  - first:
+      213: 21300104
+    second: Goat_Unloaded_Idle_north_02
+  - first:
+      213: 21300106
+    second: Goat_Unloaded_Idle_north_03
+  - first:
+      213: 21300108
+    second: Goat_Unloaded_Idle_north_04
+  - first:
+      213: 21300110
+    second: Goat_Unloaded_Idle_north_05
+  - first:
+      213: 21300112
+    second: Goat_Unloaded_Idle_north_06
+  - first:
+      213: 21300114
+    second: Goat_Unloaded_Idle_north_07
+  - first:
+      213: 21300116
+    second: Goat_Unloaded_Idle_north_08
+  - first:
+      213: 21300118
+    second: Goat_Unloaded_Idle_north-west_00
+  - first:
+      213: 21300120
+    second: Goat_Unloaded_Idle_north-west_01
+  - first:
+      213: 21300122
+    second: Goat_Unloaded_Idle_north-west_02
+  - first:
+      213: 21300124
+    second: Goat_Unloaded_Idle_north-west_03
+  - first:
+      213: 21300126
+    second: Goat_Unloaded_Idle_north-west_04
+  - first:
+      213: 21300128
+    second: Goat_Unloaded_Idle_north-west_05
+  - first:
+      213: 21300130
+    second: Goat_Unloaded_Idle_north-west_06
+  - first:
+      213: 21300132
+    second: Goat_Unloaded_Idle_north-west_07
+  - first:
+      213: 21300134
+    second: Goat_Unloaded_Idle_north-west_08
+  - first:
+      213: 21300136
+    second: Goat_Unloaded_Idle_north-west_09
+  - first:
+      213: 21300138
+    second: Goat_Unloaded_Idle_north-west_10
+  - first:
+      213: 21300140
+    second: Goat_Unloaded_Idle_north-west_11
+  - first:
+      213: 21300142
+    second: Goat_Unloaded_Idle_west_00
+  - first:
+      213: 21300144
+    second: Goat_Unloaded_Idle_west_01
+  - first:
+      213: 21300146
+    second: Goat_Unloaded_Idle_west_02
+  - first:
+      213: 21300148
+    second: Goat_Unloaded_Idle_west_03
+  - first:
+      213: 21300150
+    second: Goat_Unloaded_Idle_west_04
+  - first:
+      213: 21300152
+    second: Goat_Unloaded_Idle_west_05
+  - first:
+      213: 21300154
+    second: Goat_Unloaded_Idle_west_06
+  - first:
+      213: 21300156
+    second: Goat_Unloaded_Idle_west_07
+  - first:
+      213: 21300158
+    second: Goat_Unloaded_Idle_west_08
+  - first:
+      213: 21300160
+    second: Goat_Unloaded_Idle_west_09
+  - first:
+      213: 21300162
+    second: Goat_Unloaded_Idle_west_10
+  - first:
+      213: 21300164
+    second: Goat_Unloaded_Idle_west_11
+  - first:
+      213: 21300166
+    second: Goat_Unloaded_Idle_west_12
+  - first:
+      213: 21300168
+    second: Goat_Unloaded_Idle_west_13
+  - first:
+      213: 21300170
+    second: Goat_Unloaded_Idle_west_14
+  - first:
+      213: 21300172
+    second: Goat_Unloaded_Idle_west_15
+  - first:
+      213: 21300174
+    second: Goat_Unloaded_Idle_west_16
+  - first:
+      213: 21300176
+    second: Goat_Unloaded_Idle_west_17
+  - first:
+      213: 21300178
+    second: Goat_Unloaded_Idle_west_18
+  - first:
+      213: 21300180
+    second: Goat_Unloaded_Idle_west_19
+  - first:
+      213: 21300182
+    second: Goat_Unloaded_Idle_south-west_00
+  - first:
+      213: 21300184
+    second: Goat_Unloaded_Idle_south-west_01
+  - first:
+      213: 21300186
+    second: Goat_Unloaded_Idle_south-west_02
+  - first:
+      213: 21300188
+    second: Goat_Unloaded_Idle_south-west_03
+  - first:
+      213: 21300190
+    second: Goat_Unloaded_Idle_south-west_04
+  - first:
+      213: 21300192
+    second: Goat_Unloaded_Idle_south-west_05
+  - first:
+      213: 21300194
+    second: Goat_Unloaded_Idle_south-west_06
+  - first:
+      213: 21300196
+    second: Goat_Unloaded_Idle_south-west_07
+  - first:
+      213: 21300198
+    second: Goat_Unloaded_Idle_south-west_08
+  - first:
+      213: 21300200
+    second: Goat_Unloaded_Idle_south-west_09
+  - first:
+      213: 21300202
+    second: Goat_Unloaded_Idle_south-west_10
+  - first:
+      213: 21300204
+    second: Goat_Unloaded_Idle_south-west_11
+  - first:
+      213: 21300206
+    second: Goat_Unloaded_Idle_south-west_12
+  - first:
+      213: 21300208
+    second: Goat_Unloaded_Idle_south-west_13
+  - first:
+      213: 21300210
+    second: Goat_Unloaded_Idle_south-west_14
+  - first:
+      213: 21300212
+    second: Goat_Unloaded_Idle_south-west_15
+  - first:
+      213: 21300214
+    second: Goat_Unloaded_Idle_south-west_16
+  - first:
+      213: 21300216
+    second: Goat_Unloaded_Idle_south-west_17
+  - first:
+      213: 21300218
+    second: Goat_Unloaded_Idle_south-west_18
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f95377f6b2703b57924efd344ec1570e
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8db3fc57088c779e2bf8d4370049f4ea
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6e800c6e15594dda5a8b99eebd80f6c
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8af7caa035f39e037cdea7bb1427f5ed
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490a12956392bc801f3dce457c1e13b4
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 665250366e2b6b56a7ad789624dc948e
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6046525781652f7ad8cbfecc1a3b4112
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d20e366311e95754fdfff33901ebe461
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f411797d8f0f32ed5aaebc041879e0fd
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_09
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1420a1cc8d398ea98b2b28a2441be8
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south_10
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 868
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecf929c48bcfd4f837f3718259d61a0
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0851a30344f7e29b420f7d31c17d256a
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ffdf7905660a10a312b3da43e5f8884
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 234310c16ed67dfd4edaab59daa2bfc9
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef09a3fa101ed75c9bcc33f6934b52c
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9774d5a9dff490d4a62ada2c02f4140
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c06afba82b2338bc6183c3b92bc98a72
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e03bb439f0e54d3c1b48629cf95da9
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc8fe841a70c8d1db56b642d2fb6145
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afdfafaeb2e33c4e7055a6043839beab
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_09
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f06172d3bda0d2b36d98527e02dede
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_10
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6916399ba376d1234a33faae888f85e4
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_11
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3613e4814760f6caa92cca067e8342
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_12
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b767b4de78b796d6525f3c05149348a1
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_13
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937661fc1fd36c91830250eafbb4aecc
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_14
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41f975390e393a2ce30cdf94a8315e36
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_15
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c837cd0e12e1da0fd4e4dee0e6a584
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_16
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4df99d183766f14d2674bbd192fdd11
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_17
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2568610320c4949db6ed8afd5c51493e
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-east_18
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 744
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306c737bb99c2418213e4295fe24da8a
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dc29eca240a281b8cee8adb467d5cf5
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc2d72896d1822c69b586ddba34fbb2
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66525b81e4c2734f8c52feed99ac91ab
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a0e97965106f0c8caa3a9d1c4e6386
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785260c615b233693e16aa07d1319dd7
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f194d51b584c843ed5cdf4bb6251fdfe
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2026a46da2c94a705d7a70b995da59d6
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18815ca0d3ed368fc891b34f49042529
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30a869163ca4517c7bc3cf63e5d7c89
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_09
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b4eb6fb972bdfeee818c7c56c398734
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_10
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0638cc2ee2d265e0606a3d7804b62da3
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_east_11
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 620
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e075bd3172bd906fcae09121306756e0
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9207a65ed6b2ed69dfc1ff0d8092e4aa
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21cccd58c1047496a919055e10adf38b
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7b6c73d48f49344ae0487d8fce2a08
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ef5db875e9483a0e79ac5647c2de6d
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc9535fb11dbb4034ed2207cf4e62b3
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2224d64a1def712c4b1bd9d527fb7333
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1711af0c6f06b4597512159306dc3401
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 496
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d6cfa674439e1ed14d4f4e040bc61b
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abb5f29840cce818138c716a6f04402
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3bc8796e9c120fab635dea1bce7e359
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43cba381f119da3a17c3be79540e979
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14b26a1699839b8e38f51c0354f7419a
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 344db9de04cd9de0f51d8c8d09ada0b9
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f96ecabb50ea77b8e80194bea093da9e
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde593bca3b62c09938e7e9bcf2d82a3
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f472cfcded758fb6700a0b1d436707c
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 372
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b36996fefc266ef769e13e8892e5e3
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a834dd4581c4d00ca1717df4f6358807
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c80c9dc0d91e226b15f33061285f837
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f0fc3488abc7ab474a3c54edfcaca1
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db22bf880cd4612704c5f8ee2b52fa6
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf02fc5f64c000fab2d1d7247692080
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f668f28f72180ceedba8e2b380a0a478
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5957e053713202fb9410cad39b432034
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d4086d6819f02d8374662374c88b48
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7537f846928750558667d942d50a1c
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_09
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d39f902f2a195a3bbe1af45d2673a1c
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_10
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3698b00199a3eb9c54c9c452b7dbb95
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_north-west_11
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 248
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7276aa1d3df224c96873a9c76404a7
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40dc626befa831cf1e5422459922c803
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dbd5a8632a5179509c6619a55953db6
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b0723aead5fe6cc40c673371e1dbe4
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ca8b97f22c1f9b759ba25b8d0c1982
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f321ff32d5179af4276ff236205b3ea
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db396c45f27726a60de8b4bac281341
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1247d8a50865c6018193acc897e52bf2
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef3dccede4695cf107e45cec110f71c
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6695f449077d33e13c86fb5bd60faf8
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_09
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c37de89da8f314632700641782212dc
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_10
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5117ad3cc48f60033ec63129d028d4f3
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_11
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8037209fe1893286eaf5b56abdd8631b
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_12
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3ab71eaa9f29e9e5d340cfefcea896d
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_13
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2ae30285c389e84d5b8f90c4e23cfc8
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_14
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71daa20934a3de91ed5b53358fb1e842
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_15
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a9e1472b173466e1ca95f891dd22e0
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_16
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca729c007d39c420cab543dceeacdccc
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_17
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10a1ea053f06408bfed811d2b40d65a7
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_18
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2a0435f5db009321f0f5fb3dc591c2
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_west_19
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 124
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 272b07c5876eea1da535a23396c4de1a
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a06ca1852b1aca7b5ded6f01395ff3d
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8615e90790b4ea862abcccbc1cd83425
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c9c2dd0b520cf02e6f80356d242a54
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f9113d02630b9861c05324737caca8
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4914556aad6b4422e9549358440e2e3d
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e35ff4c9877314083f522f4fc3470a
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc12f446665afb186d642635985e5285
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6872c09f62cadac66c93624aeb5a8e0f
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_08
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19bdd91fb5e158c7379de071a09059c
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_09
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d1e991cdaab0582cbf213a3fcf0eda4
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_10
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9820f9cc11ba181c9c33b55c21d82732
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_11
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fcd661777044615575c5b374a736eff
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_12
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c75ab08b2eadeacd2b72d0453a28aa
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_13
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a364f39392794ae7f3dfd562402f57
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_14
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5151fb02366793dfc4c19e53255fd34f
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_15
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de4879ea399506a47f74a444a14c5812
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_16
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f783b2d0868cae820e72d32536823353
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_17
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301c73c57873f9a29a6dd9132af7fba1
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Idle_south-west_18
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3898d68953fc9e31d19d1b047f23ad35
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 97d34757bc23fa32728c728e49f6d546
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Goat_Unloaded_Idle_south_00: 21300000
+      Goat_Unloaded_Idle_south_01: 21300002
+      Goat_Unloaded_Idle_south_02: 21300004
+      Goat_Unloaded_Idle_south_03: 21300006
+      Goat_Unloaded_Idle_south_04: 21300008
+      Goat_Unloaded_Idle_south_05: 21300010
+      Goat_Unloaded_Idle_south_06: 21300012
+      Goat_Unloaded_Idle_south_07: 21300014
+      Goat_Unloaded_Idle_south_08: 21300016
+      Goat_Unloaded_Idle_south_09: 21300018
+      Goat_Unloaded_Idle_south_10: 21300020
+      Goat_Unloaded_Idle_south-east_00: 21300022
+      Goat_Unloaded_Idle_south-east_01: 21300024
+      Goat_Unloaded_Idle_south-east_02: 21300026
+      Goat_Unloaded_Idle_south-east_03: 21300028
+      Goat_Unloaded_Idle_south-east_04: 21300030
+      Goat_Unloaded_Idle_south-east_05: 21300032
+      Goat_Unloaded_Idle_south-east_06: 21300034
+      Goat_Unloaded_Idle_south-east_07: 21300036
+      Goat_Unloaded_Idle_south-east_08: 21300038
+      Goat_Unloaded_Idle_south-east_09: 21300040
+      Goat_Unloaded_Idle_south-east_10: 21300042
+      Goat_Unloaded_Idle_south-east_11: 21300044
+      Goat_Unloaded_Idle_south-east_12: 21300046
+      Goat_Unloaded_Idle_south-east_13: 21300048
+      Goat_Unloaded_Idle_south-east_14: 21300050
+      Goat_Unloaded_Idle_south-east_15: 21300052
+      Goat_Unloaded_Idle_south-east_16: 21300054
+      Goat_Unloaded_Idle_south-east_17: 21300056
+      Goat_Unloaded_Idle_south-east_18: 21300058
+      Goat_Unloaded_Idle_east_00: 21300060
+      Goat_Unloaded_Idle_east_01: 21300062
+      Goat_Unloaded_Idle_east_02: 21300064
+      Goat_Unloaded_Idle_east_03: 21300066
+      Goat_Unloaded_Idle_east_04: 21300068
+      Goat_Unloaded_Idle_east_05: 21300070
+      Goat_Unloaded_Idle_east_06: 21300072
+      Goat_Unloaded_Idle_east_07: 21300074
+      Goat_Unloaded_Idle_east_08: 21300076
+      Goat_Unloaded_Idle_east_09: 21300078
+      Goat_Unloaded_Idle_east_10: 21300080
+      Goat_Unloaded_Idle_east_11: 21300082
+      Goat_Unloaded_Idle_north-east_00: 21300084
+      Goat_Unloaded_Idle_north-east_01: 21300086
+      Goat_Unloaded_Idle_north-east_02: 21300088
+      Goat_Unloaded_Idle_north-east_03: 21300090
+      Goat_Unloaded_Idle_north-east_04: 21300092
+      Goat_Unloaded_Idle_north-east_05: 21300094
+      Goat_Unloaded_Idle_north-east_06: 21300096
+      Goat_Unloaded_Idle_north-east_07: 21300098
+      Goat_Unloaded_Idle_north_00: 21300100
+      Goat_Unloaded_Idle_north_01: 21300102
+      Goat_Unloaded_Idle_north_02: 21300104
+      Goat_Unloaded_Idle_north_03: 21300106
+      Goat_Unloaded_Idle_north_04: 21300108
+      Goat_Unloaded_Idle_north_05: 21300110
+      Goat_Unloaded_Idle_north_06: 21300112
+      Goat_Unloaded_Idle_north_07: 21300114
+      Goat_Unloaded_Idle_north_08: 21300116
+      Goat_Unloaded_Idle_north-west_00: 21300118
+      Goat_Unloaded_Idle_north-west_01: 21300120
+      Goat_Unloaded_Idle_north-west_02: 21300122
+      Goat_Unloaded_Idle_north-west_03: 21300124
+      Goat_Unloaded_Idle_north-west_04: 21300126
+      Goat_Unloaded_Idle_north-west_05: 21300128
+      Goat_Unloaded_Idle_north-west_06: 21300130
+      Goat_Unloaded_Idle_north-west_07: 21300132
+      Goat_Unloaded_Idle_north-west_08: 21300134
+      Goat_Unloaded_Idle_north-west_09: 21300136
+      Goat_Unloaded_Idle_north-west_10: 21300138
+      Goat_Unloaded_Idle_north-west_11: 21300140
+      Goat_Unloaded_Idle_west_00: 21300142
+      Goat_Unloaded_Idle_west_01: 21300144
+      Goat_Unloaded_Idle_west_02: 21300146
+      Goat_Unloaded_Idle_west_03: 21300148
+      Goat_Unloaded_Idle_west_04: 21300150
+      Goat_Unloaded_Idle_west_05: 21300152
+      Goat_Unloaded_Idle_west_06: 21300154
+      Goat_Unloaded_Idle_west_07: 21300156
+      Goat_Unloaded_Idle_west_08: 21300158
+      Goat_Unloaded_Idle_west_09: 21300160
+      Goat_Unloaded_Idle_west_10: 21300162
+      Goat_Unloaded_Idle_west_11: 21300164
+      Goat_Unloaded_Idle_west_12: 21300166
+      Goat_Unloaded_Idle_west_13: 21300168
+      Goat_Unloaded_Idle_west_14: 21300170
+      Goat_Unloaded_Idle_west_15: 21300172
+      Goat_Unloaded_Idle_west_16: 21300174
+      Goat_Unloaded_Idle_west_17: 21300176
+      Goat_Unloaded_Idle_west_18: 21300178
+      Goat_Unloaded_Idle_west_19: 21300180
+      Goat_Unloaded_Idle_south-west_00: 21300182
+      Goat_Unloaded_Idle_south-west_01: 21300184
+      Goat_Unloaded_Idle_south-west_02: 21300186
+      Goat_Unloaded_Idle_south-west_03: 21300188
+      Goat_Unloaded_Idle_south-west_04: 21300190
+      Goat_Unloaded_Idle_south-west_05: 21300192
+      Goat_Unloaded_Idle_south-west_06: 21300194
+      Goat_Unloaded_Idle_south-west_07: 21300196
+      Goat_Unloaded_Idle_south-west_08: 21300198
+      Goat_Unloaded_Idle_south-west_09: 21300200
+      Goat_Unloaded_Idle_south-west_10: 21300202
+      Goat_Unloaded_Idle_south-west_11: 21300204
+      Goat_Unloaded_Idle_south-west_12: 21300206
+      Goat_Unloaded_Idle_south-west_13: 21300208
+      Goat_Unloaded_Idle_south-west_14: 21300210
+      Goat_Unloaded_Idle_south-west_15: 21300212
+      Goat_Unloaded_Idle_south-west_16: 21300214
+      Goat_Unloaded_Idle_south-west_17: 21300216
+      Goat_Unloaded_Idle_south-west_18: 21300218
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2459 @@
+fileFormatVersion: 2
+guid: 6577978681548aede12f9711fdd2a257
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Goat_Unloaded_Walk_south_00
+  - first:
+      213: 21300002
+    second: Goat_Unloaded_Walk_south_01
+  - first:
+      213: 21300004
+    second: Goat_Unloaded_Walk_south_02
+  - first:
+      213: 21300006
+    second: Goat_Unloaded_Walk_south_03
+  - first:
+      213: 21300008
+    second: Goat_Unloaded_Walk_south_04
+  - first:
+      213: 21300010
+    second: Goat_Unloaded_Walk_south_05
+  - first:
+      213: 21300012
+    second: Goat_Unloaded_Walk_south_06
+  - first:
+      213: 21300014
+    second: Goat_Unloaded_Walk_south_07
+  - first:
+      213: 21300016
+    second: Goat_Unloaded_Walk_south_08
+  - first:
+      213: 21300018
+    second: Goat_Unloaded_Walk_south_09
+  - first:
+      213: 21300020
+    second: Goat_Unloaded_Walk_south-east_00
+  - first:
+      213: 21300022
+    second: Goat_Unloaded_Walk_south-east_01
+  - first:
+      213: 21300024
+    second: Goat_Unloaded_Walk_south-east_02
+  - first:
+      213: 21300026
+    second: Goat_Unloaded_Walk_south-east_03
+  - first:
+      213: 21300028
+    second: Goat_Unloaded_Walk_south-east_04
+  - first:
+      213: 21300030
+    second: Goat_Unloaded_Walk_south-east_05
+  - first:
+      213: 21300032
+    second: Goat_Unloaded_Walk_south-east_06
+  - first:
+      213: 21300034
+    second: Goat_Unloaded_Walk_south-east_07
+  - first:
+      213: 21300036
+    second: Goat_Unloaded_Walk_south-east_08
+  - first:
+      213: 21300038
+    second: Goat_Unloaded_Walk_south-east_09
+  - first:
+      213: 21300040
+    second: Goat_Unloaded_Walk_south-east_10
+  - first:
+      213: 21300042
+    second: Goat_Unloaded_Walk_south-east_11
+  - first:
+      213: 21300044
+    second: Goat_Unloaded_Walk_south-east_12
+  - first:
+      213: 21300046
+    second: Goat_Unloaded_Walk_east_00
+  - first:
+      213: 21300048
+    second: Goat_Unloaded_Walk_east_01
+  - first:
+      213: 21300050
+    second: Goat_Unloaded_Walk_east_02
+  - first:
+      213: 21300052
+    second: Goat_Unloaded_Walk_east_03
+  - first:
+      213: 21300054
+    second: Goat_Unloaded_Walk_east_04
+  - first:
+      213: 21300056
+    second: Goat_Unloaded_Walk_east_05
+  - first:
+      213: 21300058
+    second: Goat_Unloaded_Walk_east_06
+  - first:
+      213: 21300060
+    second: Goat_Unloaded_Walk_east_07
+  - first:
+      213: 21300062
+    second: Goat_Unloaded_Walk_east_08
+  - first:
+      213: 21300064
+    second: Goat_Unloaded_Walk_east_09
+  - first:
+      213: 21300066
+    second: Goat_Unloaded_Walk_east_10
+  - first:
+      213: 21300068
+    second: Goat_Unloaded_Walk_east_11
+  - first:
+      213: 21300070
+    second: Goat_Unloaded_Walk_north-east_00
+  - first:
+      213: 21300072
+    second: Goat_Unloaded_Walk_north-east_01
+  - first:
+      213: 21300074
+    second: Goat_Unloaded_Walk_north-east_02
+  - first:
+      213: 21300076
+    second: Goat_Unloaded_Walk_north-east_03
+  - first:
+      213: 21300078
+    second: Goat_Unloaded_Walk_north-east_04
+  - first:
+      213: 21300080
+    second: Goat_Unloaded_Walk_north-east_05
+  - first:
+      213: 21300082
+    second: Goat_Unloaded_Walk_north-east_06
+  - first:
+      213: 21300084
+    second: Goat_Unloaded_Walk_north-east_07
+  - first:
+      213: 21300086
+    second: Goat_Unloaded_Walk_north-east_08
+  - first:
+      213: 21300088
+    second: Goat_Unloaded_Walk_north-east_09
+  - first:
+      213: 21300090
+    second: Goat_Unloaded_Walk_north_00
+  - first:
+      213: 21300092
+    second: Goat_Unloaded_Walk_north_01
+  - first:
+      213: 21300094
+    second: Goat_Unloaded_Walk_north_02
+  - first:
+      213: 21300096
+    second: Goat_Unloaded_Walk_north_03
+  - first:
+      213: 21300098
+    second: Goat_Unloaded_Walk_north_04
+  - first:
+      213: 21300100
+    second: Goat_Unloaded_Walk_north_05
+  - first:
+      213: 21300102
+    second: Goat_Unloaded_Walk_north_06
+  - first:
+      213: 21300104
+    second: Goat_Unloaded_Walk_north_07
+  - first:
+      213: 21300106
+    second: Goat_Unloaded_Walk_north_08
+  - first:
+      213: 21300108
+    second: Goat_Unloaded_Walk_north_09
+  - first:
+      213: 21300110
+    second: Goat_Unloaded_Walk_north_10
+  - first:
+      213: 21300112
+    second: Goat_Unloaded_Walk_north_11
+  - first:
+      213: 21300114
+    second: Goat_Unloaded_Walk_north-west_00
+  - first:
+      213: 21300116
+    second: Goat_Unloaded_Walk_north-west_01
+  - first:
+      213: 21300118
+    second: Goat_Unloaded_Walk_north-west_02
+  - first:
+      213: 21300120
+    second: Goat_Unloaded_Walk_north-west_03
+  - first:
+      213: 21300122
+    second: Goat_Unloaded_Walk_north-west_04
+  - first:
+      213: 21300124
+    second: Goat_Unloaded_Walk_north-west_05
+  - first:
+      213: 21300126
+    second: Goat_Unloaded_Walk_north-west_06
+  - first:
+      213: 21300128
+    second: Goat_Unloaded_Walk_north-west_07
+  - first:
+      213: 21300130
+    second: Goat_Unloaded_Walk_north-west_08
+  - first:
+      213: 21300132
+    second: Goat_Unloaded_Walk_north-west_09
+  - first:
+      213: 21300134
+    second: Goat_Unloaded_Walk_west_00
+  - first:
+      213: 21300136
+    second: Goat_Unloaded_Walk_west_01
+  - first:
+      213: 21300138
+    second: Goat_Unloaded_Walk_west_02
+  - first:
+      213: 21300140
+    second: Goat_Unloaded_Walk_west_03
+  - first:
+      213: 21300142
+    second: Goat_Unloaded_Walk_west_04
+  - first:
+      213: 21300144
+    second: Goat_Unloaded_Walk_west_05
+  - first:
+      213: 21300146
+    second: Goat_Unloaded_Walk_west_06
+  - first:
+      213: 21300148
+    second: Goat_Unloaded_Walk_west_07
+  - first:
+      213: 21300150
+    second: Goat_Unloaded_Walk_west_08
+  - first:
+      213: 21300152
+    second: Goat_Unloaded_Walk_west_09
+  - first:
+      213: 21300154
+    second: Goat_Unloaded_Walk_west_10
+  - first:
+      213: 21300156
+    second: Goat_Unloaded_Walk_west_11
+  - first:
+      213: 21300158
+    second: Goat_Unloaded_Walk_south-west_00
+  - first:
+      213: 21300160
+    second: Goat_Unloaded_Walk_south-west_01
+  - first:
+      213: 21300162
+    second: Goat_Unloaded_Walk_south-west_02
+  - first:
+      213: 21300164
+    second: Goat_Unloaded_Walk_south-west_03
+  - first:
+      213: 21300166
+    second: Goat_Unloaded_Walk_south-west_04
+  - first:
+      213: 21300168
+    second: Goat_Unloaded_Walk_south-west_05
+  - first:
+      213: 21300170
+    second: Goat_Unloaded_Walk_south-west_06
+  - first:
+      213: 21300172
+    second: Goat_Unloaded_Walk_south-west_07
+  - first:
+      213: 21300174
+    second: Goat_Unloaded_Walk_south-west_08
+  - first:
+      213: 21300176
+    second: Goat_Unloaded_Walk_south-west_09
+  - first:
+      213: 21300178
+    second: Goat_Unloaded_Walk_south-west_10
+  - first:
+      213: 21300180
+    second: Goat_Unloaded_Walk_south-west_11
+  - first:
+      213: 21300182
+    second: Goat_Unloaded_Walk_south-west_12
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c08f998287a7971bf282b9cf0e87b1fb
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1db35d53627a8d7bb754703f363c8e8a
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4409083f7e5361c99c7bee5a391e8ed2
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9940591544b2d8ca1694e548fc6bef4e
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5373a493173fa715b862db5db6b42fe2
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba433855f255e43118ec8f3c16fe401
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 388affcc722c415f9a7f2d159c8e6022
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5e4666d8a6435e32cba65c2c0631ebb
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4cff9b142741a8b921228b80a173e84
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 938
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e001c5752744aadf58a6a5b0ab666796
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e37affdd6e65acca8c1cc647f9b4b16
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0038b98cb33c360cbab1916930beaa81
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd851aa642727cb69dbc59e204454068
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf9ac55cabf053b97014d88a7e9a3fc
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0adee5205a593e3bb5b9558323877af3
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5adad50494b83ef2038bb4485db38248
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91c9b6adde779c7d5e3b11bce4feafc
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb62b448fbfe355c1e0bcf0f6852248
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ca4a4d8f2705ed8a5a40071628ec6d
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c212be4187413314826e0ef1c8eda89e
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53c86ed69146828fcaa05973f1e6cc5
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_11
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7af4ede328b11e4dc31c84ac54f975
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-east_12
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 804
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d420916a7bece0efaf6eda1791e6bd22
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7161b143109845d48bae5812cd59d30b
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e340f5993483c19f0cca517488103e93
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072679a5838ce2f766063336dacb5bc4
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2404eb134de3a55de5d01c99f807b811
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b4c6c5f40c446ff4332fe6071a72d7
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a24a710ee925f0bd60686b54ec6fdc4
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae467fcfad17792d760eadbfeea7d39
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d6abc3fbcbe5fbe8524ebb341d7fa31
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9397fa774945b71c551d5f00862c1277
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390c3cca6a9761cc191d45008600ed51
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 059c4e45568d3be8caca08b9a2a36e50
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_east_11
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 670
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c09960f3d0ad2c8dbe6a0b1ac26f011
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc6523701e3fe8e648d45f166d82054
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77f4a93eaa263eb04cd1fadeebb919e
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f865a049dedc1d8515a0fb820fc83a
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30e47dce576c82cce6f42ec4837d70d
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d67be8a254c262129c90f452bcae01
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae528a5405269281b6a098c224328718
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e962e504832ef9d509ced0cc77559f63
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20546ab7ebaf08baeafc34e332c983d0
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8442e4632eaabc0ec8e2a13fe1930bb
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-east_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 536
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 430ada59c11dad2a4c968399f6552768
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0f2727eb28117bd59a78c866c16463a
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb77f7f7aca404486919e9682ab58ddd
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea8ee61d7cd5608c6483af79c93d8223
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6132c76f23ab0028cb51767e4754413
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edea9f9c0518c1e0caf0ece6a0286ba9
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d2274701753bb3fed29b583b3917aa1
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419f6716564cb2ec05ed0f5327298cc8
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88c014eec6c43a1e10e99f6a33a481a5
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b0c807289bcbe959974ef5edc0fa750
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67991cb81653a0a9992a4b89f4a60691
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ed7dd5747d8626919aef487f063dcb8
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north_11
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 402
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c23426bb56c0750a5845e2f91131bb
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f5151beaa34bd617a370e9e99ddd8b
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4202aba61cd3fb0c929877ea40d72d00
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248c3a9b88e74a52320b941e9f695200
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bf064942d963b2bc07c1b307bb4bc4
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eace6d1d5559241230a565a8c1a3e90f
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 520cc4d3102eee0f4597b303069a6c74
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c163582a7db148f54c55969d760d88d
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3072ebc585f8ae7c3d0b2361305007e
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fed2bec6f5e7d85a4cbe07c5ce6b512
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_north-west_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 268
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6edfd729fe0ff7957474b870857278d1
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e93869b71610bdacb65e48a3fe0820e
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5185aadd660e316490e73c73de54b2e0
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9917c8023ae1ea449112f93ae282197b
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: befb9af84b2628528704972022166788
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 656befaa639605efdd87e448a8609038
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f015aa3670ad1fd45621b2433d3e72
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a8027dc608f81f0f2202ad0a4c1b052
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999d886df6b53e86e3962e6a615ff90c
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfb0f0f5bbbb5f74f4761393c333e277
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ae75d0e35ce30fe8a08e46c56c196e
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d8e3b007897979f52092d07c5cb1ed
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_west_11
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 134
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20dbdc256c5c61b6a4009ee54e51200
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5088a93a0db850d22790395eeb5ec8da
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39933795e68f4d337208ea43731d84f
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1aed3e0803d173f202bcfffebc61248
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e07135d1b831b45af69af857030f8cc
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba9dde75f0c12e2ab8919f2e42b1c1ae
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847baadb69d489b041eb54a2e1ef6a7b
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c0a474293d55e5913bec165efe192a
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ae4c2fe375c0862476337ec3928b81f
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_08
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13030083943e42b571c7c0368fc7bb1
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_09
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b0575975d23115b707dfd8295f5933
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_10
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c9ebd49f6740bb57f4496ef67a8a8a
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_11
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276aea0bb9af9b6ae78098cb345adab4
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goat_Unloaded_Walk_south-west_12
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 0
+        width: 134
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201347f7d3b8ec4a33875c76a4d7948b
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ba5d58bf74652d525f7c3bf43e6d1c68
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Goat_Unloaded_Walk_south_00: 21300000
+      Goat_Unloaded_Walk_south_01: 21300002
+      Goat_Unloaded_Walk_south_02: 21300004
+      Goat_Unloaded_Walk_south_03: 21300006
+      Goat_Unloaded_Walk_south_04: 21300008
+      Goat_Unloaded_Walk_south_05: 21300010
+      Goat_Unloaded_Walk_south_06: 21300012
+      Goat_Unloaded_Walk_south_07: 21300014
+      Goat_Unloaded_Walk_south_08: 21300016
+      Goat_Unloaded_Walk_south_09: 21300018
+      Goat_Unloaded_Walk_south-east_00: 21300020
+      Goat_Unloaded_Walk_south-east_01: 21300022
+      Goat_Unloaded_Walk_south-east_02: 21300024
+      Goat_Unloaded_Walk_south-east_03: 21300026
+      Goat_Unloaded_Walk_south-east_04: 21300028
+      Goat_Unloaded_Walk_south-east_05: 21300030
+      Goat_Unloaded_Walk_south-east_06: 21300032
+      Goat_Unloaded_Walk_south-east_07: 21300034
+      Goat_Unloaded_Walk_south-east_08: 21300036
+      Goat_Unloaded_Walk_south-east_09: 21300038
+      Goat_Unloaded_Walk_south-east_10: 21300040
+      Goat_Unloaded_Walk_south-east_11: 21300042
+      Goat_Unloaded_Walk_south-east_12: 21300044
+      Goat_Unloaded_Walk_east_00: 21300046
+      Goat_Unloaded_Walk_east_01: 21300048
+      Goat_Unloaded_Walk_east_02: 21300050
+      Goat_Unloaded_Walk_east_03: 21300052
+      Goat_Unloaded_Walk_east_04: 21300054
+      Goat_Unloaded_Walk_east_05: 21300056
+      Goat_Unloaded_Walk_east_06: 21300058
+      Goat_Unloaded_Walk_east_07: 21300060
+      Goat_Unloaded_Walk_east_08: 21300062
+      Goat_Unloaded_Walk_east_09: 21300064
+      Goat_Unloaded_Walk_east_10: 21300066
+      Goat_Unloaded_Walk_east_11: 21300068
+      Goat_Unloaded_Walk_north-east_00: 21300070
+      Goat_Unloaded_Walk_north-east_01: 21300072
+      Goat_Unloaded_Walk_north-east_02: 21300074
+      Goat_Unloaded_Walk_north-east_03: 21300076
+      Goat_Unloaded_Walk_north-east_04: 21300078
+      Goat_Unloaded_Walk_north-east_05: 21300080
+      Goat_Unloaded_Walk_north-east_06: 21300082
+      Goat_Unloaded_Walk_north-east_07: 21300084
+      Goat_Unloaded_Walk_north-east_08: 21300086
+      Goat_Unloaded_Walk_north-east_09: 21300088
+      Goat_Unloaded_Walk_north_00: 21300090
+      Goat_Unloaded_Walk_north_01: 21300092
+      Goat_Unloaded_Walk_north_02: 21300094
+      Goat_Unloaded_Walk_north_03: 21300096
+      Goat_Unloaded_Walk_north_04: 21300098
+      Goat_Unloaded_Walk_north_05: 21300100
+      Goat_Unloaded_Walk_north_06: 21300102
+      Goat_Unloaded_Walk_north_07: 21300104
+      Goat_Unloaded_Walk_north_08: 21300106
+      Goat_Unloaded_Walk_north_09: 21300108
+      Goat_Unloaded_Walk_north_10: 21300110
+      Goat_Unloaded_Walk_north_11: 21300112
+      Goat_Unloaded_Walk_north-west_00: 21300114
+      Goat_Unloaded_Walk_north-west_01: 21300116
+      Goat_Unloaded_Walk_north-west_02: 21300118
+      Goat_Unloaded_Walk_north-west_03: 21300120
+      Goat_Unloaded_Walk_north-west_04: 21300122
+      Goat_Unloaded_Walk_north-west_05: 21300124
+      Goat_Unloaded_Walk_north-west_06: 21300126
+      Goat_Unloaded_Walk_north-west_07: 21300128
+      Goat_Unloaded_Walk_north-west_08: 21300130
+      Goat_Unloaded_Walk_north-west_09: 21300132
+      Goat_Unloaded_Walk_west_00: 21300134
+      Goat_Unloaded_Walk_west_01: 21300136
+      Goat_Unloaded_Walk_west_02: 21300138
+      Goat_Unloaded_Walk_west_03: 21300140
+      Goat_Unloaded_Walk_west_04: 21300142
+      Goat_Unloaded_Walk_west_05: 21300144
+      Goat_Unloaded_Walk_west_06: 21300146
+      Goat_Unloaded_Walk_west_07: 21300148
+      Goat_Unloaded_Walk_west_08: 21300150
+      Goat_Unloaded_Walk_west_09: 21300152
+      Goat_Unloaded_Walk_west_10: 21300154
+      Goat_Unloaded_Walk_west_11: 21300156
+      Goat_Unloaded_Walk_south-west_00: 21300158
+      Goat_Unloaded_Walk_south-west_01: 21300160
+      Goat_Unloaded_Walk_south-west_02: 21300162
+      Goat_Unloaded_Walk_south-west_03: 21300164
+      Goat_Unloaded_Walk_south-west_04: 21300166
+      Goat_Unloaded_Walk_south-west_05: 21300168
+      Goat_Unloaded_Walk_south-west_06: 21300170
+      Goat_Unloaded_Walk_south-west_07: 21300172
+      Goat_Unloaded_Walk_south-west_08: 21300174
+      Goat_Unloaded_Walk_south-west_09: 21300176
+      Goat_Unloaded_Walk_south-west_10: 21300178
+      Goat_Unloaded_Walk_south-west_11: 21300180
+      Goat_Unloaded_Walk_south-west_12: 21300182
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

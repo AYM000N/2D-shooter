@@ -1,0 +1,3084 @@
+fileFormatVersion: 2
+guid: b61540ed86f080b16fe7156b9701261d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Eldritch_Floating_Movement_south_00
+  - first:
+      213: 21300002
+    second: Eldritch_Floating_Movement_south_01
+  - first:
+      213: 21300004
+    second: Eldritch_Floating_Movement_south_02
+  - first:
+      213: 21300006
+    second: Eldritch_Floating_Movement_south_03
+  - first:
+      213: 21300008
+    second: Eldritch_Floating_Movement_south_04
+  - first:
+      213: 21300010
+    second: Eldritch_Floating_Movement_south_05
+  - first:
+      213: 21300012
+    second: Eldritch_Floating_Movement_south_06
+  - first:
+      213: 21300014
+    second: Eldritch_Floating_Movement_south_07
+  - first:
+      213: 21300016
+    second: Eldritch_Floating_Movement_south_08
+  - first:
+      213: 21300018
+    second: Eldritch_Floating_Movement_south_09
+  - first:
+      213: 21300020
+    second: Eldritch_Floating_Movement_south_10
+  - first:
+      213: 21300022
+    second: Eldritch_Floating_Movement_south_11
+  - first:
+      213: 21300024
+    second: Eldritch_Floating_Movement_south_12
+  - first:
+      213: 21300026
+    second: Eldritch_Floating_Movement_south_13
+  - first:
+      213: 21300028
+    second: Eldritch_Floating_Movement_south-east_00
+  - first:
+      213: 21300030
+    second: Eldritch_Floating_Movement_south-east_01
+  - first:
+      213: 21300032
+    second: Eldritch_Floating_Movement_south-east_02
+  - first:
+      213: 21300034
+    second: Eldritch_Floating_Movement_south-east_03
+  - first:
+      213: 21300036
+    second: Eldritch_Floating_Movement_south-east_04
+  - first:
+      213: 21300038
+    second: Eldritch_Floating_Movement_south-east_05
+  - first:
+      213: 21300040
+    second: Eldritch_Floating_Movement_south-east_06
+  - first:
+      213: 21300042
+    second: Eldritch_Floating_Movement_south-east_07
+  - first:
+      213: 21300044
+    second: Eldritch_Floating_Movement_south-east_08
+  - first:
+      213: 21300046
+    second: Eldritch_Floating_Movement_south-east_09
+  - first:
+      213: 21300048
+    second: Eldritch_Floating_Movement_south-east_10
+  - first:
+      213: 21300050
+    second: Eldritch_Floating_Movement_south-east_11
+  - first:
+      213: 21300052
+    second: Eldritch_Floating_Movement_south-east_12
+  - first:
+      213: 21300054
+    second: Eldritch_Floating_Movement_south-east_13
+  - first:
+      213: 21300056
+    second: Eldritch_Floating_Movement_south-east_14
+  - first:
+      213: 21300058
+    second: Eldritch_Floating_Movement_east_00
+  - first:
+      213: 21300060
+    second: Eldritch_Floating_Movement_east_01
+  - first:
+      213: 21300062
+    second: Eldritch_Floating_Movement_east_02
+  - first:
+      213: 21300064
+    second: Eldritch_Floating_Movement_east_03
+  - first:
+      213: 21300066
+    second: Eldritch_Floating_Movement_east_04
+  - first:
+      213: 21300068
+    second: Eldritch_Floating_Movement_east_05
+  - first:
+      213: 21300070
+    second: Eldritch_Floating_Movement_east_06
+  - first:
+      213: 21300072
+    second: Eldritch_Floating_Movement_east_07
+  - first:
+      213: 21300074
+    second: Eldritch_Floating_Movement_east_08
+  - first:
+      213: 21300076
+    second: Eldritch_Floating_Movement_east_09
+  - first:
+      213: 21300078
+    second: Eldritch_Floating_Movement_east_10
+  - first:
+      213: 21300080
+    second: Eldritch_Floating_Movement_east_11
+  - first:
+      213: 21300082
+    second: Eldritch_Floating_Movement_east_12
+  - first:
+      213: 21300084
+    second: Eldritch_Floating_Movement_east_13
+  - first:
+      213: 21300086
+    second: Eldritch_Floating_Movement_east_14
+  - first:
+      213: 21300088
+    second: Eldritch_Floating_Movement_north-east_00
+  - first:
+      213: 21300090
+    second: Eldritch_Floating_Movement_north-east_01
+  - first:
+      213: 21300092
+    second: Eldritch_Floating_Movement_north-east_02
+  - first:
+      213: 21300094
+    second: Eldritch_Floating_Movement_north-east_03
+  - first:
+      213: 21300096
+    second: Eldritch_Floating_Movement_north-east_04
+  - first:
+      213: 21300098
+    second: Eldritch_Floating_Movement_north-east_05
+  - first:
+      213: 21300100
+    second: Eldritch_Floating_Movement_north-east_06
+  - first:
+      213: 21300102
+    second: Eldritch_Floating_Movement_north-east_07
+  - first:
+      213: 21300104
+    second: Eldritch_Floating_Movement_north-east_08
+  - first:
+      213: 21300106
+    second: Eldritch_Floating_Movement_north-east_09
+  - first:
+      213: 21300108
+    second: Eldritch_Floating_Movement_north-east_10
+  - first:
+      213: 21300110
+    second: Eldritch_Floating_Movement_north-east_11
+  - first:
+      213: 21300112
+    second: Eldritch_Floating_Movement_north-east_12
+  - first:
+      213: 21300114
+    second: Eldritch_Floating_Movement_north-east_13
+  - first:
+      213: 21300116
+    second: Eldritch_Floating_Movement_north_00
+  - first:
+      213: 21300118
+    second: Eldritch_Floating_Movement_north_01
+  - first:
+      213: 21300120
+    second: Eldritch_Floating_Movement_north_02
+  - first:
+      213: 21300122
+    second: Eldritch_Floating_Movement_north_03
+  - first:
+      213: 21300124
+    second: Eldritch_Floating_Movement_north_04
+  - first:
+      213: 21300126
+    second: Eldritch_Floating_Movement_north_05
+  - first:
+      213: 21300128
+    second: Eldritch_Floating_Movement_north_06
+  - first:
+      213: 21300130
+    second: Eldritch_Floating_Movement_north_07
+  - first:
+      213: 21300132
+    second: Eldritch_Floating_Movement_north_08
+  - first:
+      213: 21300134
+    second: Eldritch_Floating_Movement_north_09
+  - first:
+      213: 21300136
+    second: Eldritch_Floating_Movement_north_10
+  - first:
+      213: 21300138
+    second: Eldritch_Floating_Movement_north_11
+  - first:
+      213: 21300140
+    second: Eldritch_Floating_Movement_north_12
+  - first:
+      213: 21300142
+    second: Eldritch_Floating_Movement_north_13
+  - first:
+      213: 21300144
+    second: Eldritch_Floating_Movement_north_14
+  - first:
+      213: 21300146
+    second: Eldritch_Floating_Movement_north-west_00
+  - first:
+      213: 21300148
+    second: Eldritch_Floating_Movement_north-west_01
+  - first:
+      213: 21300150
+    second: Eldritch_Floating_Movement_north-west_02
+  - first:
+      213: 21300152
+    second: Eldritch_Floating_Movement_north-west_03
+  - first:
+      213: 21300154
+    second: Eldritch_Floating_Movement_north-west_04
+  - first:
+      213: 21300156
+    second: Eldritch_Floating_Movement_north-west_05
+  - first:
+      213: 21300158
+    second: Eldritch_Floating_Movement_north-west_06
+  - first:
+      213: 21300160
+    second: Eldritch_Floating_Movement_north-west_07
+  - first:
+      213: 21300162
+    second: Eldritch_Floating_Movement_north-west_08
+  - first:
+      213: 21300164
+    second: Eldritch_Floating_Movement_north-west_09
+  - first:
+      213: 21300166
+    second: Eldritch_Floating_Movement_north-west_10
+  - first:
+      213: 21300168
+    second: Eldritch_Floating_Movement_north-west_11
+  - first:
+      213: 21300170
+    second: Eldritch_Floating_Movement_north-west_12
+  - first:
+      213: 21300172
+    second: Eldritch_Floating_Movement_north-west_13
+  - first:
+      213: 21300174
+    second: Eldritch_Floating_Movement_west_00
+  - first:
+      213: 21300176
+    second: Eldritch_Floating_Movement_west_01
+  - first:
+      213: 21300178
+    second: Eldritch_Floating_Movement_west_02
+  - first:
+      213: 21300180
+    second: Eldritch_Floating_Movement_west_03
+  - first:
+      213: 21300182
+    second: Eldritch_Floating_Movement_west_04
+  - first:
+      213: 21300184
+    second: Eldritch_Floating_Movement_west_05
+  - first:
+      213: 21300186
+    second: Eldritch_Floating_Movement_west_06
+  - first:
+      213: 21300188
+    second: Eldritch_Floating_Movement_west_07
+  - first:
+      213: 21300190
+    second: Eldritch_Floating_Movement_west_08
+  - first:
+      213: 21300192
+    second: Eldritch_Floating_Movement_west_09
+  - first:
+      213: 21300194
+    second: Eldritch_Floating_Movement_west_10
+  - first:
+      213: 21300196
+    second: Eldritch_Floating_Movement_west_11
+  - first:
+      213: 21300198
+    second: Eldritch_Floating_Movement_west_12
+  - first:
+      213: 21300200
+    second: Eldritch_Floating_Movement_west_13
+  - first:
+      213: 21300202
+    second: Eldritch_Floating_Movement_west_14
+  - first:
+      213: 21300204
+    second: Eldritch_Floating_Movement_south-west_00
+  - first:
+      213: 21300206
+    second: Eldritch_Floating_Movement_south-west_01
+  - first:
+      213: 21300208
+    second: Eldritch_Floating_Movement_south-west_02
+  - first:
+      213: 21300210
+    second: Eldritch_Floating_Movement_south-west_03
+  - first:
+      213: 21300212
+    second: Eldritch_Floating_Movement_south-west_04
+  - first:
+      213: 21300214
+    second: Eldritch_Floating_Movement_south-west_05
+  - first:
+      213: 21300216
+    second: Eldritch_Floating_Movement_south-west_06
+  - first:
+      213: 21300218
+    second: Eldritch_Floating_Movement_south-west_07
+  - first:
+      213: 21300220
+    second: Eldritch_Floating_Movement_south-west_08
+  - first:
+      213: 21300222
+    second: Eldritch_Floating_Movement_south-west_09
+  - first:
+      213: 21300224
+    second: Eldritch_Floating_Movement_south-west_10
+  - first:
+      213: 21300226
+    second: Eldritch_Floating_Movement_south-west_11
+  - first:
+      213: 21300228
+    second: Eldritch_Floating_Movement_south-west_12
+  - first:
+      213: 21300230
+    second: Eldritch_Floating_Movement_south-west_13
+  - first:
+      213: 21300232
+    second: Eldritch_Floating_Movement_south-west_14
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658578b09823ce062fe0ea1c68b9da6d
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5192884590480a0195f3ae6695461521
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff5a17a9a5836cf2840635fe8135bc0
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 437397ffb2e41a3eecb8293e43cce3e8
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d04ef976a1c15f95eb0c7452d6cdd328
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3c8c76a67560eb4fbfac8bdcfc87dab
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100a0b6f86c4c98df3e85e0eaeaa234b
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b6581f9f222f7e51f43e2508ff7669
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fad59894b7ebefaafde01688801cdd3
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605ae17cebcbc4ec75b386389aa1b579
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5f99fd08a00592f512e80f25c97462
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef07a8135a8038fc5f8c10d8792e4f6a
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ed126e386d90021d27d1ab57a74e8e
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 1064
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3e30869fc79c02c4851c82325cfae4
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af26a44658c668be6807584108fd8ae7
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecddc6fe0fa1f544b448e3c48ccd7208
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3489059bb108c9dca3d9968e3ade9fd4
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8575b55b90540b078f258a26e1382ff1
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1398a06e880d21bece3885412c3a3763
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c70a88bead7d5b7b35aab43546a1075
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7df3205fc199bc27798d58797f61c246
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87322140bc6b038f27abc5b1e893837a
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ecc38f8a3897ddd0da3d1a89099143c
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d258218a753a7cfb087ad6f6f8549b
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d22e0f7a96bfd19ed308e4618198fc
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2127886d536b7e1448b607d3e0f8e9d
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a82651e7ffb91519327789c7682b1bb9
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b5e2c03ae0a7fb797b3b96c360877f
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-east_14
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 912
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5907269a4d2ed739d9406c6d0cd9826e
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08b9d572f9e47862d9cf71c057a06b9
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdc2336b41990bb526d8a77d8f46ec61
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260c6217b5160a83d1de28b13dfb58e2
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5670ec68a5fd5d6e206fdcc9bdf4e0
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71565732cc5690f5ff0ac304106ce0dc
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9398f805c8ce40ff1298e87c1dc5fc1
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b213769584e0fd34f43dc39d3d9aa3
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f98199a56d4e6f724fb9e8e09516d68
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f3c1345d9392da17cd227085b4bf5d4
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e035759c8a50c15243c204e100ca8e1
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 409777b879f1ce88e46ee0e4e13d281d
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63b4912d52fdb220e14a0c0d5df602e
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c56c2bb25c1b74159fb3322577072c5
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecb070b2be33bf7b5610bd778221ac9
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_east_14
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 760
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477b480f7d7a7ca52dd409c120531425
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24fcb379262c84f1075dd528c26d400
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124a82454b54f66032662fd4938e9fcd
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eccdc583c16ba73ae4ef5aac8fa84df
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4316822f71a6cd6daca6b2a4b066fba
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09e4101241fdc31bda205daa87132f8f
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7445634b0f3c2529a648181d08dc3bd7
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cc33258c83d7643f0bef452b0a0a88b
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 136a8aaeb97aaac78f0df0e6422661cc
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 645edb90ed71931c60502f5209afe040
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2f1fbc5fd96dcdf153205db775700c3
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc10229a46df8739b7b57f725fff5cd9
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7729eb1ca0df3e484dc2eff087d5fc
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e904b106b886de2a927ab57dbff4769
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-east_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 608
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0188a0f25c2cccaace85c25cfa1a2028
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aad9f9106e0f27c4d30dfc091b7f87a4
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e91189587ad7e4e40d980fad0abb88
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d30dcadaf52122b58f66e4cbefdff6
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9153b3854c836ba891e0ffa3c88296
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c030b06f23f6425eeb8f51ac0250efc4
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116ae9674fb5bf38243fc36b33a77699
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65497766ea30644d86be8b9015197cc
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62d955747d543e501dd49d36432f83e
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8002174a3b54440590897653934ce8b
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7f0ed5c34fb5bb9a34ce548e2a24a50
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55212952beaa01793b12dabcafaabbb
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2686f8d2cf7046ebaf701047df32c7d
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b673e119f848f02f078a46481d1121
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ed5da150570c1b9ce5118338bdd5b1
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north_14
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 456
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54593a6c736c4df59febfc5feb854e6
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3605ec6b677d63b6b7d76a15a0cbd8b
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48918dce27ef8b92247c18a14a9261ec
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6fbde15bbcb402d7878c6fdcc6acac
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cde203f2352df63810827d9ffb616df
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7418432cf25e06e96219d9416bc86b9
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6dd612aa7bfba3edbd1e062820ba4a
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e856e11a5cf7aa560bc854ef8be58e40
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2448f6651f2a7070e56e2509d80311a8
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1fa6445cea755a03ffc949a8917013d
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5d1e8b8439c3b7612ac0fed4151897
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551e4aa9677062ffa414e276f5bab64f
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e2c1341558f702fe30beeea19b7248
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d005f8a2bd9992cd6b2e2627e42bcc9
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_north-west_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 304
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e719c3b57019a27fb0ac786b4044935
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 016313e99065644c48f254dc16643d03
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc17d83de316199e40caa5f946cfe9fb
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341d2edbe430050d6af1808e32e67772
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4722ebb6d1003a72f83fc9fc07e3c6bd
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbcc812cbd960e795c3ff45f8d11c5ba
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c023e052cb4361697889fe4ce197dbb9
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edad5c5e7388ed58f73c080db42396b5
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49eff7a3f419089cb4b7f044accbc13
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25f9e558fcfff8e33e569c4e2c17a046
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f9e9811f42bf8822bff0b01c3aa50e
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12de9b490d19b38ec9cbc1b1601c0ec0
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 337fba4149ed1492858c4b81ba0ff572
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e980715b2171734d80db0fd0039b911e
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a0f2645f00d1e68604c3beb40f75e2e
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_west_14
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 152
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15904fce6bcb67e506c2166cbb3e53b6
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0aa54db1280de23011da56005ba5b1c
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb3c5e05f254a2d2207f323df23d1e5
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aa3032d89b73a8e3114745a90535d2f
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ed8c65859b6fbcaa890f1bb455e5331
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79bbb62ce64f1d5e6a1541bc6c25aa4
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb6f18f892131065dacf3950b672284
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852ef1a54a5c85dba314af3518c1e939
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8102afae5dc8eb795a2e0d1c7ff25c4d
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_08
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f66160943a14f8f719c461644340bb20
+      internalID: 21300220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_09
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8439a22a36335164311dfa047805fce0
+      internalID: 21300222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_10
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1457c31586b3d5b86c60ee82d364bcd4
+      internalID: 21300224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_11
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994a3bf6d5894d858e9956428115c009
+      internalID: 21300226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a50cd0ae59e0af59f873afaeba411a
+      internalID: 21300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_13
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a2fd334687cab4f06c65a841b26a5b9
+      internalID: 21300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Floating_Movement_south-west_14
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 0
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e47ad24d63b33ee6a769fd4df3cb9fa4
+      internalID: 21300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 8e2f0f295d3a2027b27016e043663ed5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Eldritch_Floating_Movement_south_00: 21300000
+      Eldritch_Floating_Movement_south_01: 21300002
+      Eldritch_Floating_Movement_south_02: 21300004
+      Eldritch_Floating_Movement_south_03: 21300006
+      Eldritch_Floating_Movement_south_04: 21300008
+      Eldritch_Floating_Movement_south_05: 21300010
+      Eldritch_Floating_Movement_south_06: 21300012
+      Eldritch_Floating_Movement_south_07: 21300014
+      Eldritch_Floating_Movement_south_08: 21300016
+      Eldritch_Floating_Movement_south_09: 21300018
+      Eldritch_Floating_Movement_south_10: 21300020
+      Eldritch_Floating_Movement_south_11: 21300022
+      Eldritch_Floating_Movement_south_12: 21300024
+      Eldritch_Floating_Movement_south_13: 21300026
+      Eldritch_Floating_Movement_south-east_00: 21300028
+      Eldritch_Floating_Movement_south-east_01: 21300030
+      Eldritch_Floating_Movement_south-east_02: 21300032
+      Eldritch_Floating_Movement_south-east_03: 21300034
+      Eldritch_Floating_Movement_south-east_04: 21300036
+      Eldritch_Floating_Movement_south-east_05: 21300038
+      Eldritch_Floating_Movement_south-east_06: 21300040
+      Eldritch_Floating_Movement_south-east_07: 21300042
+      Eldritch_Floating_Movement_south-east_08: 21300044
+      Eldritch_Floating_Movement_south-east_09: 21300046
+      Eldritch_Floating_Movement_south-east_10: 21300048
+      Eldritch_Floating_Movement_south-east_11: 21300050
+      Eldritch_Floating_Movement_south-east_12: 21300052
+      Eldritch_Floating_Movement_south-east_13: 21300054
+      Eldritch_Floating_Movement_south-east_14: 21300056
+      Eldritch_Floating_Movement_east_00: 21300058
+      Eldritch_Floating_Movement_east_01: 21300060
+      Eldritch_Floating_Movement_east_02: 21300062
+      Eldritch_Floating_Movement_east_03: 21300064
+      Eldritch_Floating_Movement_east_04: 21300066
+      Eldritch_Floating_Movement_east_05: 21300068
+      Eldritch_Floating_Movement_east_06: 21300070
+      Eldritch_Floating_Movement_east_07: 21300072
+      Eldritch_Floating_Movement_east_08: 21300074
+      Eldritch_Floating_Movement_east_09: 21300076
+      Eldritch_Floating_Movement_east_10: 21300078
+      Eldritch_Floating_Movement_east_11: 21300080
+      Eldritch_Floating_Movement_east_12: 21300082
+      Eldritch_Floating_Movement_east_13: 21300084
+      Eldritch_Floating_Movement_east_14: 21300086
+      Eldritch_Floating_Movement_north-east_00: 21300088
+      Eldritch_Floating_Movement_north-east_01: 21300090
+      Eldritch_Floating_Movement_north-east_02: 21300092
+      Eldritch_Floating_Movement_north-east_03: 21300094
+      Eldritch_Floating_Movement_north-east_04: 21300096
+      Eldritch_Floating_Movement_north-east_05: 21300098
+      Eldritch_Floating_Movement_north-east_06: 21300100
+      Eldritch_Floating_Movement_north-east_07: 21300102
+      Eldritch_Floating_Movement_north-east_08: 21300104
+      Eldritch_Floating_Movement_north-east_09: 21300106
+      Eldritch_Floating_Movement_north-east_10: 21300108
+      Eldritch_Floating_Movement_north-east_11: 21300110
+      Eldritch_Floating_Movement_north-east_12: 21300112
+      Eldritch_Floating_Movement_north-east_13: 21300114
+      Eldritch_Floating_Movement_north_00: 21300116
+      Eldritch_Floating_Movement_north_01: 21300118
+      Eldritch_Floating_Movement_north_02: 21300120
+      Eldritch_Floating_Movement_north_03: 21300122
+      Eldritch_Floating_Movement_north_04: 21300124
+      Eldritch_Floating_Movement_north_05: 21300126
+      Eldritch_Floating_Movement_north_06: 21300128
+      Eldritch_Floating_Movement_north_07: 21300130
+      Eldritch_Floating_Movement_north_08: 21300132
+      Eldritch_Floating_Movement_north_09: 21300134
+      Eldritch_Floating_Movement_north_10: 21300136
+      Eldritch_Floating_Movement_north_11: 21300138
+      Eldritch_Floating_Movement_north_12: 21300140
+      Eldritch_Floating_Movement_north_13: 21300142
+      Eldritch_Floating_Movement_north_14: 21300144
+      Eldritch_Floating_Movement_north-west_00: 21300146
+      Eldritch_Floating_Movement_north-west_01: 21300148
+      Eldritch_Floating_Movement_north-west_02: 21300150
+      Eldritch_Floating_Movement_north-west_03: 21300152
+      Eldritch_Floating_Movement_north-west_04: 21300154
+      Eldritch_Floating_Movement_north-west_05: 21300156
+      Eldritch_Floating_Movement_north-west_06: 21300158
+      Eldritch_Floating_Movement_north-west_07: 21300160
+      Eldritch_Floating_Movement_north-west_08: 21300162
+      Eldritch_Floating_Movement_north-west_09: 21300164
+      Eldritch_Floating_Movement_north-west_10: 21300166
+      Eldritch_Floating_Movement_north-west_11: 21300168
+      Eldritch_Floating_Movement_north-west_12: 21300170
+      Eldritch_Floating_Movement_north-west_13: 21300172
+      Eldritch_Floating_Movement_west_00: 21300174
+      Eldritch_Floating_Movement_west_01: 21300176
+      Eldritch_Floating_Movement_west_02: 21300178
+      Eldritch_Floating_Movement_west_03: 21300180
+      Eldritch_Floating_Movement_west_04: 21300182
+      Eldritch_Floating_Movement_west_05: 21300184
+      Eldritch_Floating_Movement_west_06: 21300186
+      Eldritch_Floating_Movement_west_07: 21300188
+      Eldritch_Floating_Movement_west_08: 21300190
+      Eldritch_Floating_Movement_west_09: 21300192
+      Eldritch_Floating_Movement_west_10: 21300194
+      Eldritch_Floating_Movement_west_11: 21300196
+      Eldritch_Floating_Movement_west_12: 21300198
+      Eldritch_Floating_Movement_west_13: 21300200
+      Eldritch_Floating_Movement_west_14: 21300202
+      Eldritch_Floating_Movement_south-west_00: 21300204
+      Eldritch_Floating_Movement_south-west_01: 21300206
+      Eldritch_Floating_Movement_south-west_02: 21300208
+      Eldritch_Floating_Movement_south-west_03: 21300210
+      Eldritch_Floating_Movement_south-west_04: 21300212
+      Eldritch_Floating_Movement_south-west_05: 21300214
+      Eldritch_Floating_Movement_south-west_06: 21300216
+      Eldritch_Floating_Movement_south-west_07: 21300218
+      Eldritch_Floating_Movement_south-west_08: 21300220
+      Eldritch_Floating_Movement_south-west_09: 21300222
+      Eldritch_Floating_Movement_south-west_10: 21300224
+      Eldritch_Floating_Movement_south-west_11: 21300226
+      Eldritch_Floating_Movement_south-west_12: 21300228
+      Eldritch_Floating_Movement_south-west_13: 21300230
+      Eldritch_Floating_Movement_south-west_14: 21300232
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

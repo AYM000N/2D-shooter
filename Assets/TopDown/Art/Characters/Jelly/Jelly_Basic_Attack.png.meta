@@ -1,0 +1,3359 @@
+fileFormatVersion: 2
+guid: 3d3bb40c85554273c547dd13c9e55b12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Jelly_Basic_Attack_south_00
+  - first:
+      213: 21300002
+    second: Jelly_Basic_Attack_south_01
+  - first:
+      213: 21300004
+    second: Jelly_Basic_Attack_south_02
+  - first:
+      213: 21300006
+    second: Jelly_Basic_Attack_south_03
+  - first:
+      213: 21300008
+    second: Jelly_Basic_Attack_south_04
+  - first:
+      213: 21300010
+    second: Jelly_Basic_Attack_south_05
+  - first:
+      213: 21300012
+    second: Jelly_Basic_Attack_south_06
+  - first:
+      213: 21300014
+    second: Jelly_Basic_Attack_south_07
+  - first:
+      213: 21300016
+    second: Jelly_Basic_Attack_south_08
+  - first:
+      213: 21300018
+    second: Jelly_Basic_Attack_south_09
+  - first:
+      213: 21300020
+    second: Jelly_Basic_Attack_south_10
+  - first:
+      213: 21300022
+    second: Jelly_Basic_Attack_south_11
+  - first:
+      213: 21300024
+    second: Jelly_Basic_Attack_south_12
+  - first:
+      213: 21300026
+    second: Jelly_Basic_Attack_south_13
+  - first:
+      213: 21300028
+    second: Jelly_Basic_Attack_south_14
+  - first:
+      213: 21300030
+    second: Jelly_Basic_Attack_south_15
+  - first:
+      213: 21300032
+    second: Jelly_Basic_Attack_south-east_00
+  - first:
+      213: 21300034
+    second: Jelly_Basic_Attack_south-east_01
+  - first:
+      213: 21300036
+    second: Jelly_Basic_Attack_south-east_02
+  - first:
+      213: 21300038
+    second: Jelly_Basic_Attack_south-east_03
+  - first:
+      213: 21300040
+    second: Jelly_Basic_Attack_south-east_04
+  - first:
+      213: 21300042
+    second: Jelly_Basic_Attack_south-east_05
+  - first:
+      213: 21300044
+    second: Jelly_Basic_Attack_south-east_06
+  - first:
+      213: 21300046
+    second: Jelly_Basic_Attack_south-east_07
+  - first:
+      213: 21300048
+    second: Jelly_Basic_Attack_south-east_08
+  - first:
+      213: 21300050
+    second: Jelly_Basic_Attack_south-east_09
+  - first:
+      213: 21300052
+    second: Jelly_Basic_Attack_south-east_10
+  - first:
+      213: 21300054
+    second: Jelly_Basic_Attack_south-east_11
+  - first:
+      213: 21300056
+    second: Jelly_Basic_Attack_south-east_12
+  - first:
+      213: 21300058
+    second: Jelly_Basic_Attack_south-east_13
+  - first:
+      213: 21300060
+    second: Jelly_Basic_Attack_south-east_14
+  - first:
+      213: 21300062
+    second: Jelly_Basic_Attack_south-east_15
+  - first:
+      213: 21300064
+    second: Jelly_Basic_Attack_east_00
+  - first:
+      213: 21300066
+    second: Jelly_Basic_Attack_east_01
+  - first:
+      213: 21300068
+    second: Jelly_Basic_Attack_east_02
+  - first:
+      213: 21300070
+    second: Jelly_Basic_Attack_east_03
+  - first:
+      213: 21300072
+    second: Jelly_Basic_Attack_east_04
+  - first:
+      213: 21300074
+    second: Jelly_Basic_Attack_east_05
+  - first:
+      213: 21300076
+    second: Jelly_Basic_Attack_east_06
+  - first:
+      213: 21300078
+    second: Jelly_Basic_Attack_east_07
+  - first:
+      213: 21300080
+    second: Jelly_Basic_Attack_east_08
+  - first:
+      213: 21300082
+    second: Jelly_Basic_Attack_east_09
+  - first:
+      213: 21300084
+    second: Jelly_Basic_Attack_east_10
+  - first:
+      213: 21300086
+    second: Jelly_Basic_Attack_east_11
+  - first:
+      213: 21300088
+    second: Jelly_Basic_Attack_east_12
+  - first:
+      213: 21300090
+    second: Jelly_Basic_Attack_east_13
+  - first:
+      213: 21300092
+    second: Jelly_Basic_Attack_east_14
+  - first:
+      213: 21300094
+    second: Jelly_Basic_Attack_east_15
+  - first:
+      213: 21300096
+    second: Jelly_Basic_Attack_north-east_00
+  - first:
+      213: 21300098
+    second: Jelly_Basic_Attack_north-east_01
+  - first:
+      213: 21300100
+    second: Jelly_Basic_Attack_north-east_02
+  - first:
+      213: 21300102
+    second: Jelly_Basic_Attack_north-east_03
+  - first:
+      213: 21300104
+    second: Jelly_Basic_Attack_north-east_04
+  - first:
+      213: 21300106
+    second: Jelly_Basic_Attack_north-east_05
+  - first:
+      213: 21300108
+    second: Jelly_Basic_Attack_north-east_06
+  - first:
+      213: 21300110
+    second: Jelly_Basic_Attack_north-east_07
+  - first:
+      213: 21300112
+    second: Jelly_Basic_Attack_north-east_08
+  - first:
+      213: 21300114
+    second: Jelly_Basic_Attack_north-east_09
+  - first:
+      213: 21300116
+    second: Jelly_Basic_Attack_north-east_10
+  - first:
+      213: 21300118
+    second: Jelly_Basic_Attack_north-east_11
+  - first:
+      213: 21300120
+    second: Jelly_Basic_Attack_north-east_12
+  - first:
+      213: 21300122
+    second: Jelly_Basic_Attack_north-east_13
+  - first:
+      213: 21300124
+    second: Jelly_Basic_Attack_north-east_14
+  - first:
+      213: 21300126
+    second: Jelly_Basic_Attack_north-east_15
+  - first:
+      213: 21300128
+    second: Jelly_Basic_Attack_north_00
+  - first:
+      213: 21300130
+    second: Jelly_Basic_Attack_north_01
+  - first:
+      213: 21300132
+    second: Jelly_Basic_Attack_north_02
+  - first:
+      213: 21300134
+    second: Jelly_Basic_Attack_north_03
+  - first:
+      213: 21300136
+    second: Jelly_Basic_Attack_north_04
+  - first:
+      213: 21300138
+    second: Jelly_Basic_Attack_north_05
+  - first:
+      213: 21300140
+    second: Jelly_Basic_Attack_north_06
+  - first:
+      213: 21300142
+    second: Jelly_Basic_Attack_north_07
+  - first:
+      213: 21300144
+    second: Jelly_Basic_Attack_north_08
+  - first:
+      213: 21300146
+    second: Jelly_Basic_Attack_north_09
+  - first:
+      213: 21300148
+    second: Jelly_Basic_Attack_north_10
+  - first:
+      213: 21300150
+    second: Jelly_Basic_Attack_north_11
+  - first:
+      213: 21300152
+    second: Jelly_Basic_Attack_north_12
+  - first:
+      213: 21300154
+    second: Jelly_Basic_Attack_north_13
+  - first:
+      213: 21300156
+    second: Jelly_Basic_Attack_north_14
+  - first:
+      213: 21300158
+    second: Jelly_Basic_Attack_north_15
+  - first:
+      213: 21300160
+    second: Jelly_Basic_Attack_north-west_00
+  - first:
+      213: 21300162
+    second: Jelly_Basic_Attack_north-west_01
+  - first:
+      213: 21300164
+    second: Jelly_Basic_Attack_north-west_02
+  - first:
+      213: 21300166
+    second: Jelly_Basic_Attack_north-west_03
+  - first:
+      213: 21300168
+    second: Jelly_Basic_Attack_north-west_04
+  - first:
+      213: 21300170
+    second: Jelly_Basic_Attack_north-west_05
+  - first:
+      213: 21300172
+    second: Jelly_Basic_Attack_north-west_06
+  - first:
+      213: 21300174
+    second: Jelly_Basic_Attack_north-west_07
+  - first:
+      213: 21300176
+    second: Jelly_Basic_Attack_north-west_08
+  - first:
+      213: 21300178
+    second: Jelly_Basic_Attack_north-west_09
+  - first:
+      213: 21300180
+    second: Jelly_Basic_Attack_north-west_10
+  - first:
+      213: 21300182
+    second: Jelly_Basic_Attack_north-west_11
+  - first:
+      213: 21300184
+    second: Jelly_Basic_Attack_north-west_12
+  - first:
+      213: 21300186
+    second: Jelly_Basic_Attack_north-west_13
+  - first:
+      213: 21300188
+    second: Jelly_Basic_Attack_north-west_14
+  - first:
+      213: 21300190
+    second: Jelly_Basic_Attack_north-west_15
+  - first:
+      213: 21300192
+    second: Jelly_Basic_Attack_west_00
+  - first:
+      213: 21300194
+    second: Jelly_Basic_Attack_west_01
+  - first:
+      213: 21300196
+    second: Jelly_Basic_Attack_west_02
+  - first:
+      213: 21300198
+    second: Jelly_Basic_Attack_west_03
+  - first:
+      213: 21300200
+    second: Jelly_Basic_Attack_west_04
+  - first:
+      213: 21300202
+    second: Jelly_Basic_Attack_west_05
+  - first:
+      213: 21300204
+    second: Jelly_Basic_Attack_west_06
+  - first:
+      213: 21300206
+    second: Jelly_Basic_Attack_west_07
+  - first:
+      213: 21300208
+    second: Jelly_Basic_Attack_west_08
+  - first:
+      213: 21300210
+    second: Jelly_Basic_Attack_west_09
+  - first:
+      213: 21300212
+    second: Jelly_Basic_Attack_west_10
+  - first:
+      213: 21300214
+    second: Jelly_Basic_Attack_west_11
+  - first:
+      213: 21300216
+    second: Jelly_Basic_Attack_west_12
+  - first:
+      213: 21300218
+    second: Jelly_Basic_Attack_west_13
+  - first:
+      213: 21300220
+    second: Jelly_Basic_Attack_west_14
+  - first:
+      213: 21300222
+    second: Jelly_Basic_Attack_west_15
+  - first:
+      213: 21300224
+    second: Jelly_Basic_Attack_south-west_00
+  - first:
+      213: 21300226
+    second: Jelly_Basic_Attack_south-west_01
+  - first:
+      213: 21300228
+    second: Jelly_Basic_Attack_south-west_02
+  - first:
+      213: 21300230
+    second: Jelly_Basic_Attack_south-west_03
+  - first:
+      213: 21300232
+    second: Jelly_Basic_Attack_south-west_04
+  - first:
+      213: 21300234
+    second: Jelly_Basic_Attack_south-west_05
+  - first:
+      213: 21300236
+    second: Jelly_Basic_Attack_south-west_06
+  - first:
+      213: 21300238
+    second: Jelly_Basic_Attack_south-west_07
+  - first:
+      213: 21300240
+    second: Jelly_Basic_Attack_south-west_08
+  - first:
+      213: 21300242
+    second: Jelly_Basic_Attack_south-west_09
+  - first:
+      213: 21300244
+    second: Jelly_Basic_Attack_south-west_10
+  - first:
+      213: 21300246
+    second: Jelly_Basic_Attack_south-west_11
+  - first:
+      213: 21300248
+    second: Jelly_Basic_Attack_south-west_12
+  - first:
+      213: 21300250
+    second: Jelly_Basic_Attack_south-west_13
+  - first:
+      213: 21300252
+    second: Jelly_Basic_Attack_south-west_14
+  - first:
+      213: 21300254
+    second: Jelly_Basic_Attack_south-west_15
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f718c1364a7aa4380ed33c96f9effa
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23818cb214631a3404623f007238d396
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785bfed09620c1d110b07b91edebc5f4
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e80ffd18af0f880ea17bd43fadd721f
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c6d030edd88031ea0e457dbe2e5f4a
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b776110da2bf749d53fca8bb84201c4a
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e5d9de186dbf6b75392c579b8e4f56
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d6fb87585ac43286ee77fa353f9fee0
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 640267f5ae822c8bdc933d505d06a84a
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e211e5e75e7b79c69e6b3610f17dd710
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 997ca6071caadb614930fb08aa30b4ba
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8504428c95d3b3b4f711e22836d9e5b3
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3107d82fd6f28fb9b506804ead7b75eb
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf86bb46d25e3356dd18ca1bef4e65e
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4135c7466b7d29e0ccec2cb0a0ca2b30
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1764
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a544342089647333a958c1b93a0afe8
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 794b5fed711e5b4f53542149325b56f7
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c866d92b0b42afd6f3597579940d707
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05cfac198deb0f7b36e9e5b2b6752e0e
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3436b6bbfd7b8ce6f08644491bdffdc8
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdccdd9dbc1c48de4c2ddfdf2ca7dfb0
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36734180a7013c8fbbbe2f0a564b0ef0
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80634a39c088482cd9bc427c4dcf155
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476dd33a9aa210b85b499f81efdc4267
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0676c726bfca10f01627aa10d0cbdc82
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0546c35ae063de3ce260f44b91f99700
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29b411c8c1eb46acd9b7a42718e5ff3
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d24c0eb32885493fba2c104655dfeb7
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4721ba6faf243cb87b9883b66fd953
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cbeec39330d5abcd59386279abdba52
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e2e3af0ec1d86b99ca5f05ecb976a0
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-east_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1512
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f712895b4397f00254c256c052b36d
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf3e24bd02cdc87e58665686ee81b7f
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b333d6030eed183690a5bfc171917ffd
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84281bfb45f45016b6485eeffbdbab4
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd249c931c25f0f412f190fb96b3258
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16d343cf9d82a20d07cfaca87b0818bd
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5006678e4e8e2eaf016c773aa350fc54
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71123ce1c901b0ff6e110e3bb75c545c
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59fe0d869c8c9bd2ba2fe167ad93ad17
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e684c4a16ad742c569cd41a0c3f8404
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2a9a318957b9bfdabeaf07f2dd3567
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e74e3c45205bd34446e98898f79d6534
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20810861d032c2967b9453e2914e2300
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d684a53cc42ddb16ae3a7333177c02
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7890925903a7f486ddac1f95e18b4d0
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d961da494075bf466de8c9c269e0ffc3
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_east_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1260
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e0a1483b002481b8e996f3984d44234
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7d652ce68124ecbd7fdaf52f92c869
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34ac6802952d300af9cde8051e75dde8
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf6e9e688412255da50e76e2a64ed3b
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6e9b8727e76f6a8a829eefec5347e04
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2016ec0825fa685ee478e5e2518ddfa
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a98374d36a75cd341246d145fc9ca50
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 973633c01daf84093cd0a74fb668a39c
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f567a866d5b3267d070056be0c0ec96
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d85d03b0531d481cd97b0aa1691e7b5
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f95e3c67e265f909f1321f5f18bdc30d
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48d3f691c069f51216debb0c8c010cb
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab2c7160e085a3b2a01114541765766
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5039225e90ba07c5081a83e70b526410
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863a8647ddef999793ed7a330fba98c2
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0dbb635a02f93e08fa2f42576d401e8
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-east_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1008
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2645bc4db0e55bf9315dffdbfa7ac1f0
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816b516df971fa87e3a0ef01fa5f8934
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f3dd8075d0dc78f85f09fe4f0cddf57
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a949bbf28dcb7d85daab5396fe0685ec
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522fda9110407df5e6511c0bdc021266
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4606b36d9d18d65ef4979e7d2cafb9
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27fb0f2104eafcaa0b21242c28fdfd29
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4189a46de65fce534c2bbed31f694dc2
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd21d506a07be56ede04a5153265e065
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abbc377791afd655907c6219525e5eb7
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c5ecc3ff6ad10891d37d129f4f4ac6
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e386998452a0213b0a31c80477d6556
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59eea47b2fce2ea4a1482f9fe4ed4b39
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b74c631eb9d01271cb00a90597fb3e16
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 673a28000fe934450c54f767fc373a0d
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b15eebadc6804046aab7d1988bd298d2
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 756
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ba97abdafaee6bdddb56ca86b28a18
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b1c5f0d9353962e73cc5c564ff38660
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60cdda1e6067f15f52d6b05e8cfc45af
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0221cba47ea38b6858aa5bd9ec40f780
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f7c5d762aa81bc3595768c9ae169585
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6e76488c8200827702ea8a6e736f879
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2231874293deeb15d8644e20514c653e
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e0eca3491ee14c1301b4f4ef5eb0950
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83b3d95787ac490dd1476965107b57f9
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4375f36f518a3ab36416926927a2c731
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4716545abc9afe3b33bc47693376f7db
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27678e64104257e3c26f5fa919e78766
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50cc47e3a30a6f19df281afb11333b2b
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe25257c20740bcb97cdddd94645757f
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a26754e271b33e5751bdb2f6612110e
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eca6c431ee48c4b01e5a20a1638c11e
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_north-west_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 504
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ca2c20f814659991ff51594ae44e5c
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c0a149dc745dafa2500c0baf613f11
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f53c7fd04b5d4a2653abe1da97138e2
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182a7a5302492fe5bc98faae89a2fa23
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e26224f9427f75ff9af6b2bdc41985
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49394701a1a8aaac17172b86eebfef7e
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fffa8314433d3501a3fb40631f29c30
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ec66bccb4a8bbee1db9ed9bca94877
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc9d8871187252c4fd55d05ea4772cf3
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98433364d182cfceeed24d065b5070e
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011156c5fb31436b933388bc12b0fdb2
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3aadbd4097161e54d64a82a91cbb6d6
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14f98c1aed1ca6928a8dcaf8c7adcd89
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98103b7201498ccd0549172c727aa40f
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e931f8cb16603f64c2e17bde58b199
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6afc76ad393aed1dacf05b6e17ba7648
+      internalID: 21300220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_west_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 252
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7843edfddb56bc74c08f613240cb957
+      internalID: 21300222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff82a52c76a6b9d25f7582683c8cab7
+      internalID: 21300224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800b6c5a44c5632fa055f4c3098273ab
+      internalID: 21300226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f3275ef07c6486cb30f19b16709872
+      internalID: 21300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f64805bb767f3e31dbdd9c40cadf82
+      internalID: 21300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67d6b69d59085173f67327309ebc4107
+      internalID: 21300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad3e0d5973c6c28bb5e223d08ccf9f3
+      internalID: 21300234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e763afff97fd18855cbb7967eb7f5b
+      internalID: 21300236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1513d958c09992798b043934ede7062f
+      internalID: 21300238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_08
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01ecaf8b08382f1afc04a5512ca602d
+      internalID: 21300240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_09
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f38a5d3068df84fb6444392a21322697
+      internalID: 21300242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_10
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18740f97d5e1a9c2b5330267c048f30
+      internalID: 21300244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_11
+      rect:
+        serializedVersion: 2
+        x: 2772
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb26898fc5932898a11a505c7768ad95
+      internalID: 21300246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_12
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9907b5dfa137aeb55de13bd20f2bb4e2
+      internalID: 21300248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_13
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76b6bce977e2d046e59793c8adc5bff4
+      internalID: 21300250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_14
+      rect:
+        serializedVersion: 2
+        x: 3528
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f786eb6a037f16ace2189822dcda58e
+      internalID: 21300252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jelly_Basic_Attack_south-west_15
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 0
+        width: 252
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c10c3ae45ef0729179afc7c4ff518dc
+      internalID: 21300254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 9d3a4a066057029e387c55a30a8e8236
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Jelly_Basic_Attack_south_00: 21300000
+      Jelly_Basic_Attack_south_01: 21300002
+      Jelly_Basic_Attack_south_02: 21300004
+      Jelly_Basic_Attack_south_03: 21300006
+      Jelly_Basic_Attack_south_04: 21300008
+      Jelly_Basic_Attack_south_05: 21300010
+      Jelly_Basic_Attack_south_06: 21300012
+      Jelly_Basic_Attack_south_07: 21300014
+      Jelly_Basic_Attack_south_08: 21300016
+      Jelly_Basic_Attack_south_09: 21300018
+      Jelly_Basic_Attack_south_10: 21300020
+      Jelly_Basic_Attack_south_11: 21300022
+      Jelly_Basic_Attack_south_12: 21300024
+      Jelly_Basic_Attack_south_13: 21300026
+      Jelly_Basic_Attack_south_14: 21300028
+      Jelly_Basic_Attack_south_15: 21300030
+      Jelly_Basic_Attack_south-east_00: 21300032
+      Jelly_Basic_Attack_south-east_01: 21300034
+      Jelly_Basic_Attack_south-east_02: 21300036
+      Jelly_Basic_Attack_south-east_03: 21300038
+      Jelly_Basic_Attack_south-east_04: 21300040
+      Jelly_Basic_Attack_south-east_05: 21300042
+      Jelly_Basic_Attack_south-east_06: 21300044
+      Jelly_Basic_Attack_south-east_07: 21300046
+      Jelly_Basic_Attack_south-east_08: 21300048
+      Jelly_Basic_Attack_south-east_09: 21300050
+      Jelly_Basic_Attack_south-east_10: 21300052
+      Jelly_Basic_Attack_south-east_11: 21300054
+      Jelly_Basic_Attack_south-east_12: 21300056
+      Jelly_Basic_Attack_south-east_13: 21300058
+      Jelly_Basic_Attack_south-east_14: 21300060
+      Jelly_Basic_Attack_south-east_15: 21300062
+      Jelly_Basic_Attack_east_00: 21300064
+      Jelly_Basic_Attack_east_01: 21300066
+      Jelly_Basic_Attack_east_02: 21300068
+      Jelly_Basic_Attack_east_03: 21300070
+      Jelly_Basic_Attack_east_04: 21300072
+      Jelly_Basic_Attack_east_05: 21300074
+      Jelly_Basic_Attack_east_06: 21300076
+      Jelly_Basic_Attack_east_07: 21300078
+      Jelly_Basic_Attack_east_08: 21300080
+      Jelly_Basic_Attack_east_09: 21300082
+      Jelly_Basic_Attack_east_10: 21300084
+      Jelly_Basic_Attack_east_11: 21300086
+      Jelly_Basic_Attack_east_12: 21300088
+      Jelly_Basic_Attack_east_13: 21300090
+      Jelly_Basic_Attack_east_14: 21300092
+      Jelly_Basic_Attack_east_15: 21300094
+      Jelly_Basic_Attack_north-east_00: 21300096
+      Jelly_Basic_Attack_north-east_01: 21300098
+      Jelly_Basic_Attack_north-east_02: 21300100
+      Jelly_Basic_Attack_north-east_03: 21300102
+      Jelly_Basic_Attack_north-east_04: 21300104
+      Jelly_Basic_Attack_north-east_05: 21300106
+      Jelly_Basic_Attack_north-east_06: 21300108
+      Jelly_Basic_Attack_north-east_07: 21300110
+      Jelly_Basic_Attack_north-east_08: 21300112
+      Jelly_Basic_Attack_north-east_09: 21300114
+      Jelly_Basic_Attack_north-east_10: 21300116
+      Jelly_Basic_Attack_north-east_11: 21300118
+      Jelly_Basic_Attack_north-east_12: 21300120
+      Jelly_Basic_Attack_north-east_13: 21300122
+      Jelly_Basic_Attack_north-east_14: 21300124
+      Jelly_Basic_Attack_north-east_15: 21300126
+      Jelly_Basic_Attack_north_00: 21300128
+      Jelly_Basic_Attack_north_01: 21300130
+      Jelly_Basic_Attack_north_02: 21300132
+      Jelly_Basic_Attack_north_03: 21300134
+      Jelly_Basic_Attack_north_04: 21300136
+      Jelly_Basic_Attack_north_05: 21300138
+      Jelly_Basic_Attack_north_06: 21300140
+      Jelly_Basic_Attack_north_07: 21300142
+      Jelly_Basic_Attack_north_08: 21300144
+      Jelly_Basic_Attack_north_09: 21300146
+      Jelly_Basic_Attack_north_10: 21300148
+      Jelly_Basic_Attack_north_11: 21300150
+      Jelly_Basic_Attack_north_12: 21300152
+      Jelly_Basic_Attack_north_13: 21300154
+      Jelly_Basic_Attack_north_14: 21300156
+      Jelly_Basic_Attack_north_15: 21300158
+      Jelly_Basic_Attack_north-west_00: 21300160
+      Jelly_Basic_Attack_north-west_01: 21300162
+      Jelly_Basic_Attack_north-west_02: 21300164
+      Jelly_Basic_Attack_north-west_03: 21300166
+      Jelly_Basic_Attack_north-west_04: 21300168
+      Jelly_Basic_Attack_north-west_05: 21300170
+      Jelly_Basic_Attack_north-west_06: 21300172
+      Jelly_Basic_Attack_north-west_07: 21300174
+      Jelly_Basic_Attack_north-west_08: 21300176
+      Jelly_Basic_Attack_north-west_09: 21300178
+      Jelly_Basic_Attack_north-west_10: 21300180
+      Jelly_Basic_Attack_north-west_11: 21300182
+      Jelly_Basic_Attack_north-west_12: 21300184
+      Jelly_Basic_Attack_north-west_13: 21300186
+      Jelly_Basic_Attack_north-west_14: 21300188
+      Jelly_Basic_Attack_north-west_15: 21300190
+      Jelly_Basic_Attack_west_00: 21300192
+      Jelly_Basic_Attack_west_01: 21300194
+      Jelly_Basic_Attack_west_02: 21300196
+      Jelly_Basic_Attack_west_03: 21300198
+      Jelly_Basic_Attack_west_04: 21300200
+      Jelly_Basic_Attack_west_05: 21300202
+      Jelly_Basic_Attack_west_06: 21300204
+      Jelly_Basic_Attack_west_07: 21300206
+      Jelly_Basic_Attack_west_08: 21300208
+      Jelly_Basic_Attack_west_09: 21300210
+      Jelly_Basic_Attack_west_10: 21300212
+      Jelly_Basic_Attack_west_11: 21300214
+      Jelly_Basic_Attack_west_12: 21300216
+      Jelly_Basic_Attack_west_13: 21300218
+      Jelly_Basic_Attack_west_14: 21300220
+      Jelly_Basic_Attack_west_15: 21300222
+      Jelly_Basic_Attack_south-west_00: 21300224
+      Jelly_Basic_Attack_south-west_01: 21300226
+      Jelly_Basic_Attack_south-west_02: 21300228
+      Jelly_Basic_Attack_south-west_03: 21300230
+      Jelly_Basic_Attack_south-west_04: 21300232
+      Jelly_Basic_Attack_south-west_05: 21300234
+      Jelly_Basic_Attack_south-west_06: 21300236
+      Jelly_Basic_Attack_south-west_07: 21300238
+      Jelly_Basic_Attack_south-west_08: 21300240
+      Jelly_Basic_Attack_south-west_09: 21300242
+      Jelly_Basic_Attack_south-west_10: 21300244
+      Jelly_Basic_Attack_south-west_11: 21300246
+      Jelly_Basic_Attack_south-west_12: 21300248
+      Jelly_Basic_Attack_south-west_13: 21300250
+      Jelly_Basic_Attack_south-west_14: 21300252
+      Jelly_Basic_Attack_south-west_15: 21300254
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

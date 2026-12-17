@@ -1,0 +1,4959 @@
+fileFormatVersion: 2
+guid: 387b0f712f292cfe4b3cdb3a404f6792
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Eldritch_Death_south_00
+  - first:
+      213: 21300002
+    second: Eldritch_Death_south_01
+  - first:
+      213: 21300004
+    second: Eldritch_Death_south_02
+  - first:
+      213: 21300006
+    second: Eldritch_Death_south_03
+  - first:
+      213: 21300008
+    second: Eldritch_Death_south_04
+  - first:
+      213: 21300010
+    second: Eldritch_Death_south_05
+  - first:
+      213: 21300012
+    second: Eldritch_Death_south_06
+  - first:
+      213: 21300014
+    second: Eldritch_Death_south_07
+  - first:
+      213: 21300016
+    second: Eldritch_Death_south_08
+  - first:
+      213: 21300018
+    second: Eldritch_Death_south_09
+  - first:
+      213: 21300020
+    second: Eldritch_Death_south_10
+  - first:
+      213: 21300022
+    second: Eldritch_Death_south_11
+  - first:
+      213: 21300024
+    second: Eldritch_Death_south_12
+  - first:
+      213: 21300026
+    second: Eldritch_Death_south_13
+  - first:
+      213: 21300028
+    second: Eldritch_Death_south_14
+  - first:
+      213: 21300030
+    second: Eldritch_Death_south_15
+  - first:
+      213: 21300032
+    second: Eldritch_Death_south_16
+  - first:
+      213: 21300034
+    second: Eldritch_Death_south_17
+  - first:
+      213: 21300036
+    second: Eldritch_Death_south_18
+  - first:
+      213: 21300038
+    second: Eldritch_Death_south_19
+  - first:
+      213: 21300040
+    second: Eldritch_Death_south_20
+  - first:
+      213: 21300042
+    second: Eldritch_Death_south_21
+  - first:
+      213: 21300044
+    second: Eldritch_Death_south_22
+  - first:
+      213: 21300046
+    second: Eldritch_Death_south_23
+  - first:
+      213: 21300048
+    second: Eldritch_Death_south-east_00
+  - first:
+      213: 21300050
+    second: Eldritch_Death_south-east_01
+  - first:
+      213: 21300052
+    second: Eldritch_Death_south-east_02
+  - first:
+      213: 21300054
+    second: Eldritch_Death_south-east_03
+  - first:
+      213: 21300056
+    second: Eldritch_Death_south-east_04
+  - first:
+      213: 21300058
+    second: Eldritch_Death_south-east_05
+  - first:
+      213: 21300060
+    second: Eldritch_Death_south-east_06
+  - first:
+      213: 21300062
+    second: Eldritch_Death_south-east_07
+  - first:
+      213: 21300064
+    second: Eldritch_Death_south-east_08
+  - first:
+      213: 21300066
+    second: Eldritch_Death_south-east_09
+  - first:
+      213: 21300068
+    second: Eldritch_Death_south-east_10
+  - first:
+      213: 21300070
+    second: Eldritch_Death_south-east_11
+  - first:
+      213: 21300072
+    second: Eldritch_Death_south-east_12
+  - first:
+      213: 21300074
+    second: Eldritch_Death_south-east_13
+  - first:
+      213: 21300076
+    second: Eldritch_Death_south-east_14
+  - first:
+      213: 21300078
+    second: Eldritch_Death_south-east_15
+  - first:
+      213: 21300080
+    second: Eldritch_Death_south-east_16
+  - first:
+      213: 21300082
+    second: Eldritch_Death_south-east_17
+  - first:
+      213: 21300084
+    second: Eldritch_Death_south-east_18
+  - first:
+      213: 21300086
+    second: Eldritch_Death_south-east_19
+  - first:
+      213: 21300088
+    second: Eldritch_Death_south-east_20
+  - first:
+      213: 21300090
+    second: Eldritch_Death_south-east_21
+  - first:
+      213: 21300092
+    second: Eldritch_Death_south-east_22
+  - first:
+      213: 21300094
+    second: Eldritch_Death_south-east_23
+  - first:
+      213: 21300096
+    second: Eldritch_Death_east_00
+  - first:
+      213: 21300098
+    second: Eldritch_Death_east_01
+  - first:
+      213: 21300100
+    second: Eldritch_Death_east_02
+  - first:
+      213: 21300102
+    second: Eldritch_Death_east_03
+  - first:
+      213: 21300104
+    second: Eldritch_Death_east_04
+  - first:
+      213: 21300106
+    second: Eldritch_Death_east_05
+  - first:
+      213: 21300108
+    second: Eldritch_Death_east_06
+  - first:
+      213: 21300110
+    second: Eldritch_Death_east_07
+  - first:
+      213: 21300112
+    second: Eldritch_Death_east_08
+  - first:
+      213: 21300114
+    second: Eldritch_Death_east_09
+  - first:
+      213: 21300116
+    second: Eldritch_Death_east_10
+  - first:
+      213: 21300118
+    second: Eldritch_Death_east_11
+  - first:
+      213: 21300120
+    second: Eldritch_Death_east_12
+  - first:
+      213: 21300122
+    second: Eldritch_Death_east_13
+  - first:
+      213: 21300124
+    second: Eldritch_Death_east_14
+  - first:
+      213: 21300126
+    second: Eldritch_Death_east_15
+  - first:
+      213: 21300128
+    second: Eldritch_Death_east_16
+  - first:
+      213: 21300130
+    second: Eldritch_Death_east_17
+  - first:
+      213: 21300132
+    second: Eldritch_Death_east_18
+  - first:
+      213: 21300134
+    second: Eldritch_Death_east_19
+  - first:
+      213: 21300136
+    second: Eldritch_Death_east_20
+  - first:
+      213: 21300138
+    second: Eldritch_Death_east_21
+  - first:
+      213: 21300140
+    second: Eldritch_Death_east_22
+  - first:
+      213: 21300142
+    second: Eldritch_Death_east_23
+  - first:
+      213: 21300144
+    second: Eldritch_Death_north-east_00
+  - first:
+      213: 21300146
+    second: Eldritch_Death_north-east_01
+  - first:
+      213: 21300148
+    second: Eldritch_Death_north-east_02
+  - first:
+      213: 21300150
+    second: Eldritch_Death_north-east_03
+  - first:
+      213: 21300152
+    second: Eldritch_Death_north-east_04
+  - first:
+      213: 21300154
+    second: Eldritch_Death_north-east_05
+  - first:
+      213: 21300156
+    second: Eldritch_Death_north-east_06
+  - first:
+      213: 21300158
+    second: Eldritch_Death_north-east_07
+  - first:
+      213: 21300160
+    second: Eldritch_Death_north-east_08
+  - first:
+      213: 21300162
+    second: Eldritch_Death_north-east_09
+  - first:
+      213: 21300164
+    second: Eldritch_Death_north-east_10
+  - first:
+      213: 21300166
+    second: Eldritch_Death_north-east_11
+  - first:
+      213: 21300168
+    second: Eldritch_Death_north-east_12
+  - first:
+      213: 21300170
+    second: Eldritch_Death_north-east_13
+  - first:
+      213: 21300172
+    second: Eldritch_Death_north-east_14
+  - first:
+      213: 21300174
+    second: Eldritch_Death_north-east_15
+  - first:
+      213: 21300176
+    second: Eldritch_Death_north-east_16
+  - first:
+      213: 21300178
+    second: Eldritch_Death_north-east_17
+  - first:
+      213: 21300180
+    second: Eldritch_Death_north-east_18
+  - first:
+      213: 21300182
+    second: Eldritch_Death_north-east_19
+  - first:
+      213: 21300184
+    second: Eldritch_Death_north-east_20
+  - first:
+      213: 21300186
+    second: Eldritch_Death_north-east_21
+  - first:
+      213: 21300188
+    second: Eldritch_Death_north-east_22
+  - first:
+      213: 21300190
+    second: Eldritch_Death_north-east_23
+  - first:
+      213: 21300192
+    second: Eldritch_Death_north_00
+  - first:
+      213: 21300194
+    second: Eldritch_Death_north_01
+  - first:
+      213: 21300196
+    second: Eldritch_Death_north_02
+  - first:
+      213: 21300198
+    second: Eldritch_Death_north_03
+  - first:
+      213: 21300200
+    second: Eldritch_Death_north_04
+  - first:
+      213: 21300202
+    second: Eldritch_Death_north_05
+  - first:
+      213: 21300204
+    second: Eldritch_Death_north_06
+  - first:
+      213: 21300206
+    second: Eldritch_Death_north_07
+  - first:
+      213: 21300208
+    second: Eldritch_Death_north_08
+  - first:
+      213: 21300210
+    second: Eldritch_Death_north_09
+  - first:
+      213: 21300212
+    second: Eldritch_Death_north_10
+  - first:
+      213: 21300214
+    second: Eldritch_Death_north_11
+  - first:
+      213: 21300216
+    second: Eldritch_Death_north_12
+  - first:
+      213: 21300218
+    second: Eldritch_Death_north_13
+  - first:
+      213: 21300220
+    second: Eldritch_Death_north_14
+  - first:
+      213: 21300222
+    second: Eldritch_Death_north_15
+  - first:
+      213: 21300224
+    second: Eldritch_Death_north_16
+  - first:
+      213: 21300226
+    second: Eldritch_Death_north_17
+  - first:
+      213: 21300228
+    second: Eldritch_Death_north_18
+  - first:
+      213: 21300230
+    second: Eldritch_Death_north_19
+  - first:
+      213: 21300232
+    second: Eldritch_Death_north_20
+  - first:
+      213: 21300234
+    second: Eldritch_Death_north_21
+  - first:
+      213: 21300236
+    second: Eldritch_Death_north_22
+  - first:
+      213: 21300238
+    second: Eldritch_Death_north_23
+  - first:
+      213: 21300240
+    second: Eldritch_Death_north-west_00
+  - first:
+      213: 21300242
+    second: Eldritch_Death_north-west_01
+  - first:
+      213: 21300244
+    second: Eldritch_Death_north-west_02
+  - first:
+      213: 21300246
+    second: Eldritch_Death_north-west_03
+  - first:
+      213: 21300248
+    second: Eldritch_Death_north-west_04
+  - first:
+      213: 21300250
+    second: Eldritch_Death_north-west_05
+  - first:
+      213: 21300252
+    second: Eldritch_Death_north-west_06
+  - first:
+      213: 21300254
+    second: Eldritch_Death_north-west_07
+  - first:
+      213: 21300256
+    second: Eldritch_Death_north-west_08
+  - first:
+      213: 21300258
+    second: Eldritch_Death_north-west_09
+  - first:
+      213: 21300260
+    second: Eldritch_Death_north-west_10
+  - first:
+      213: 21300262
+    second: Eldritch_Death_north-west_11
+  - first:
+      213: 21300264
+    second: Eldritch_Death_north-west_12
+  - first:
+      213: 21300266
+    second: Eldritch_Death_north-west_13
+  - first:
+      213: 21300268
+    second: Eldritch_Death_north-west_14
+  - first:
+      213: 21300270
+    second: Eldritch_Death_north-west_15
+  - first:
+      213: 21300272
+    second: Eldritch_Death_north-west_16
+  - first:
+      213: 21300274
+    second: Eldritch_Death_north-west_17
+  - first:
+      213: 21300276
+    second: Eldritch_Death_north-west_18
+  - first:
+      213: 21300278
+    second: Eldritch_Death_north-west_19
+  - first:
+      213: 21300280
+    second: Eldritch_Death_north-west_20
+  - first:
+      213: 21300282
+    second: Eldritch_Death_north-west_21
+  - first:
+      213: 21300284
+    second: Eldritch_Death_north-west_22
+  - first:
+      213: 21300286
+    second: Eldritch_Death_north-west_23
+  - first:
+      213: 21300288
+    second: Eldritch_Death_west_00
+  - first:
+      213: 21300290
+    second: Eldritch_Death_west_01
+  - first:
+      213: 21300292
+    second: Eldritch_Death_west_02
+  - first:
+      213: 21300294
+    second: Eldritch_Death_west_03
+  - first:
+      213: 21300296
+    second: Eldritch_Death_west_04
+  - first:
+      213: 21300298
+    second: Eldritch_Death_west_05
+  - first:
+      213: 21300300
+    second: Eldritch_Death_west_06
+  - first:
+      213: 21300302
+    second: Eldritch_Death_west_07
+  - first:
+      213: 21300304
+    second: Eldritch_Death_west_08
+  - first:
+      213: 21300306
+    second: Eldritch_Death_west_09
+  - first:
+      213: 21300308
+    second: Eldritch_Death_west_10
+  - first:
+      213: 21300310
+    second: Eldritch_Death_west_11
+  - first:
+      213: 21300312
+    second: Eldritch_Death_west_12
+  - first:
+      213: 21300314
+    second: Eldritch_Death_west_13
+  - first:
+      213: 21300316
+    second: Eldritch_Death_west_14
+  - first:
+      213: 21300318
+    second: Eldritch_Death_west_15
+  - first:
+      213: 21300320
+    second: Eldritch_Death_west_16
+  - first:
+      213: 21300322
+    second: Eldritch_Death_west_17
+  - first:
+      213: 21300324
+    second: Eldritch_Death_west_18
+  - first:
+      213: 21300326
+    second: Eldritch_Death_west_19
+  - first:
+      213: 21300328
+    second: Eldritch_Death_west_20
+  - first:
+      213: 21300330
+    second: Eldritch_Death_west_21
+  - first:
+      213: 21300332
+    second: Eldritch_Death_west_22
+  - first:
+      213: 21300334
+    second: Eldritch_Death_west_23
+  - first:
+      213: 21300336
+    second: Eldritch_Death_south-west_00
+  - first:
+      213: 21300338
+    second: Eldritch_Death_south-west_01
+  - first:
+      213: 21300340
+    second: Eldritch_Death_south-west_02
+  - first:
+      213: 21300342
+    second: Eldritch_Death_south-west_03
+  - first:
+      213: 21300344
+    second: Eldritch_Death_south-west_04
+  - first:
+      213: 21300346
+    second: Eldritch_Death_south-west_05
+  - first:
+      213: 21300348
+    second: Eldritch_Death_south-west_06
+  - first:
+      213: 21300350
+    second: Eldritch_Death_south-west_07
+  - first:
+      213: 21300352
+    second: Eldritch_Death_south-west_08
+  - first:
+      213: 21300354
+    second: Eldritch_Death_south-west_09
+  - first:
+      213: 21300356
+    second: Eldritch_Death_south-west_10
+  - first:
+      213: 21300358
+    second: Eldritch_Death_south-west_11
+  - first:
+      213: 21300360
+    second: Eldritch_Death_south-west_12
+  - first:
+      213: 21300362
+    second: Eldritch_Death_south-west_13
+  - first:
+      213: 21300364
+    second: Eldritch_Death_south-west_14
+  - first:
+      213: 21300366
+    second: Eldritch_Death_south-west_15
+  - first:
+      213: 21300368
+    second: Eldritch_Death_south-west_16
+  - first:
+      213: 21300370
+    second: Eldritch_Death_south-west_17
+  - first:
+      213: 21300372
+    second: Eldritch_Death_south-west_18
+  - first:
+      213: 21300374
+    second: Eldritch_Death_south-west_19
+  - first:
+      213: 21300376
+    second: Eldritch_Death_south-west_20
+  - first:
+      213: 21300378
+    second: Eldritch_Death_south-west_21
+  - first:
+      213: 21300380
+    second: Eldritch_Death_south-west_22
+  - first:
+      213: 21300382
+    second: Eldritch_Death_south-west_23
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Eldritch_Death_south_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f874f011d69a78f1b867488c349e95
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69330a372d15bcde208dba3971de44a
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fe8dcc8c7fdbbe2fdecef49935fe02c
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b114750b260266cd962d35f2ce2f1e0b
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38eecf563cdb38748aef7a2824168d93
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8c1bbcbda1c4c0692e3f9b3be84f9d
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb8aa9deee66b78922adc4e09d9c8a2
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee6d2eb9bdf6215d8799ef63ce07c57a
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eddfe63f99d9b0a5cdbdb97ef29a3af
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a176ec9ae74ab22b296fb7f8a1845c
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5069f672ae1c5a2455bc5b662a86763
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7c446753daad08e80d709257a271ae
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473445e0e6080722e3633462d2edba85
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a4a655ab16faad6fee5f36110ac7ae
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47eaea0f07763ffa995bf944482d27a
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 3660
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d0c62a26ee267129d7eafafd22f2db8
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38c5fe3df70cc7969f15f9ff7160853
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 266f4f0c9e54a8654bee24cc8fa505cc
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124b5a8bea4b76ccf8f6e83b229ea874
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96cb0c7c8b26293e3b1957373865cf2b
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d1fac8fa51d15a5c849d15e5d60c07c
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b92692fd3f62637db472e394cc8cf66
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5131b258a2678bf74cbc5485b0a4221a
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 3416
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e753c01cecc6460957bd7cf13f344f05
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ac8668843714df8b6931a306c7984a
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b597e7b16300f34ed11b360c94b7956e
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7f681175d9884d051afbfddaaa84990
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4a7e59c5e5b0ada6c98776ee4d98fb
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83774cfdfdd29fd61848eeb2e0fcada8
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7462d21bf8e7d99c212a98717ff82afc
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10bb330fb7dbe98a9c6aaaee28d532a5
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a04f77fb9de6c6601dee0559d38086
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe6c33d2d1689ebc72a27e8980cb161
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55421848fd4a43e3cd56169df14c1606
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe7e0c2deafb86eb5579fac65d50a0b
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7e5a8b02398a2a93f59cf9453d7dd96
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ffe2edbc0d2cc8fcff69e3ece545ee7
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4322c5893bda612537e572f1ff27072
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac36c6ea9b38f756ca3ff0e8478eecea
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 3172
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deac93ecf4877ad8e91e68b894f571d8
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2982dd0a1276d047872458de269c4a
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786bf5e589e5c605cbfe03f79bae1a14
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874db6d9c87a80f322823993e8cd987c
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297d5a2ad4abf1be62382ae2315d0f56
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0cc95cb77d08ddda2203d204e98977
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbea957b8c00d3180bf78db433d9b70c
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944e3e5a19200c6740c4d79857a556cf
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-east_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 2928
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34885478e33147f640085b54acc328da
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c4f1ce9f1d8e77936a970464df527f
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 497cf8925f209a89aba3da6cacd562be
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99314a52b0839a03fb887acc3da075e2
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c078dff18d99c8dd967750e1c5a637ee
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12fb567acb8c7d6281986c1394f71c2a
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9f17b1b1813efaeffebcad6c5aef5f
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63356d8844dc5981a8b9789afd702df
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8442a5d0b6c52bf2297603521360c56
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9814d96a771d7872b1a3b08515b65cc
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b22ce375c8ab8d814b10ad01591c2581
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f02a09e772baf8b0572ecd13fbdc797
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8474de999a7a2755e9731d624de75c15
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86907fbdf22e13a23d042093add8c97a
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9fde9b701b1b8dba74dc146e5c5b4b1
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f411e373aef29d73800c1713d0000c6
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 2684
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc13cb6bef8b9ad4d8f62b96bffe015
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a829e1e6c8a82f1cc0e45839a9fdf1
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7cbac113dec5d8462d2bef3b6927a76
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483d9eca7b41408d50ebd82e21999c4a
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51dc1063dbdfa411a057d7bb2388163
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de0ea83cc9d9ab694330eca698aaf60
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c15037b47d2c0e34fc86b47529742b68
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e748b360c3b216221402becb174e3031
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_east_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 2440
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee4f8e4fa6fef986ae90b077d3ea4ef
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0421db5cf3db7a94d45fe8851b9347c2
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f99a69d32be4da7959d69a18bd386325
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df0e3dcc7af9168e5f6fefdcf3aba98b
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c33f5ddd6249abf53790023b765deeb6
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27fb58da5678a794376d9c73fa823515
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6bab1d85ecbb726e25ae9073781e03
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d20e7122b1ea4e7677378111de63ee
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c45af5755a8bd50d8f4b531050a223
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9700db31b4463976a89017cb42db8ff3
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1c035518c640eadd8ee16db05f0e035
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 123e959549ff9a8a15d0e6accf58ad92
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65523435c7ddd71af42244bf25effeb6
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d05a984b80079e90fbe23c0591cfcec
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04706aa98ad6a87040d056c2ccd2c730
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1d904fcad540ce357e45f3283bf14f
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 2196
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9e71d686086b811230736b183c9809
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5dd411b6373925af09da793b44e03a4
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d594a76156e19315bbe65accd07179f
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed65a6982cff4c2c74a79ac99f9a4e2
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268bd6da3bc88f259b411b41f1704a82
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 537b941f9628fe1db1df0026e65f9fc9
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82ef7d27876b2d692e003d51aef8e36
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99cb9f31d5cbf2e79ebbcc371982ac25
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-east_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1952
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e7d7ac1f95f5f22352106ab7f79f8ca
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9b71083b4f191e3a66958e16fd8cba
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3398235f647615adef99b532aefc7303
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08726789fcca4b3b916159df516d9218
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41fa82ee0bf3c923c06cddfcb23fdfb1
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38bb9fd0a852760faa274d2af1387ae
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7adc9fcf9b258ce9a3b91b769269093
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf6395390e7b3cad9583a1c18a53d25
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f0b6ec5aa6b25f1de4d8d3146d6722
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b36ac3c16c7faf1966cd3d794a8a1d9
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320cc99123dda4081796823511829c2f
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aa03811a3453486ef6ec5ace57575ec
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6def949d32b6f583991c560b83ca69e
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b2536e64d37afb1309d00a195db66e4
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd5bf64301099c4bf24b2e3ab977a506
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e8017d1e976cd741e9f8e695b3daf04
+      internalID: 21300220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 1708
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02fdaa2faa2127b18ab51539d61bb76
+      internalID: 21300222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 878a0b1be76e285a7c4f5e5bb211f6c6
+      internalID: 21300224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ed650a4e87d2bb7a841271d289112a
+      internalID: 21300226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b94d564365e52a1d2447bf7da50fee2
+      internalID: 21300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d73c3de757fb3c1b6024705e66a80ed
+      internalID: 21300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca92a91aae2b03a7fd9f9b9791bdbf02
+      internalID: 21300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16930da45f3a0df76a9af898157edefb
+      internalID: 21300234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b9c29382fa147c1f7db133d51d0202
+      internalID: 21300236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1464
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62af359c8bcbf4a541ee783d6aa38cdb
+      internalID: 21300238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3cff43c42bffbedf64dfe3180826c8f
+      internalID: 21300240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547ea8d56021d1fba028d79a0dd87011
+      internalID: 21300242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d8f70d8f06dee8e874c678c68f8c46c
+      internalID: 21300244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70058e101f9b8e324222df33227e1b1
+      internalID: 21300246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25ca1394f011f3ad0fe07c7861a2641
+      internalID: 21300248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e85e67a9349d8ce13dedcb20bf65db
+      internalID: 21300250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23174b1839b94a2371e8dce978eb7b66
+      internalID: 21300252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b067c053de6191d44429c76a535313d
+      internalID: 21300254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 454bc868334288cdd26279e44e3f8979
+      internalID: 21300256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786f387a9a3d8aab4503e338454023c3
+      internalID: 21300258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91516a35ff11dd1bdbf9e21eb77b4bb0
+      internalID: 21300260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e87a8855e219bb096c2de08fac5b88
+      internalID: 21300262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc3b13f7050bc1bd8a9129dfb6b95f51
+      internalID: 21300264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77d30d3c6616ddbbbdc53d4853c1e473
+      internalID: 21300266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 906c744db136ad29f75a1fd14fcb6884
+      internalID: 21300268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 1220
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c4e628fe055c79be5ebe2cf6667120
+      internalID: 21300270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81dfed543a50ddb31f8291a3d029f7fc
+      internalID: 21300272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a88c1b981c2edc29f1bbabd94c19afb
+      internalID: 21300274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249eb098a9e4a52a6d2171cc6548c0e7
+      internalID: 21300276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd8a47392c79ca7f83890ddad481c836
+      internalID: 21300278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 659be3d8d5de7fbb6d2d5ce3ef6b8c41
+      internalID: 21300280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f207be596455b8c507387ec72828c4
+      internalID: 21300282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f492346e1d71ca336ce416121a3aa0
+      internalID: 21300284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_north-west_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 976
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6c982f8a6a1a3a301bee6852356bbdf
+      internalID: 21300286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30ba97317a692b672582f629ad979662
+      internalID: 21300288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b38dd1bb70c948d97c8184911d9e30c
+      internalID: 21300290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46f84da6c6b70fb5cb591b75ff324541
+      internalID: 21300292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec0937eb090668259a3a937c2c5c18f
+      internalID: 21300294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c944d7ca1064b7c97499c20cdbb5b987
+      internalID: 21300296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed889bcca89bbf484fddb69f863f869
+      internalID: 21300298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34ef78b007eb635d495d1f76f0a41061
+      internalID: 21300300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769603a611d9144153e3bc9b237a20e2
+      internalID: 21300302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61066011ef463e66fcc6b63f4c4f50c
+      internalID: 21300304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dbdaca27309e8ec1c3fc4aaa037580d
+      internalID: 21300306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d84cb1abd032b7bc33ada4b5797d3c
+      internalID: 21300308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9a535371794397d969b98512def3b6d
+      internalID: 21300310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d40e4361c9719f397f4c1231f40ca65
+      internalID: 21300312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fe82a10bd0b4f7a2152df04d05ea2d
+      internalID: 21300314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0fb9e5e3dbae42eae09e6e29e0bfe6e
+      internalID: 21300316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 732
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d8704eb244915b4fe77bec18542989
+      internalID: 21300318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75867723693623034b9853a40f735087
+      internalID: 21300320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bf78b5ee00b8a462a1bde3bf029e871
+      internalID: 21300322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223f59c0bd708f125bffd5cffb47e949
+      internalID: 21300324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a70fe8e3397e008d6ddf8804d23afd6
+      internalID: 21300326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea6a0d6d906028d51339ed499f2f850
+      internalID: 21300328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1016135aa6c6897e4aba5ac85debb7
+      internalID: 21300330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed8499c33619eaf406d589edd6f65f8
+      internalID: 21300332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_west_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 488
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4db4737a28e09c94d63f14b692a565
+      internalID: 21300334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e71fb3f604ecb137c02fa04db8436a28
+      internalID: 21300336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_01
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef33d8aa3e39307c81fe1e5ebde7db4
+      internalID: 21300338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_02
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c27e9ba6e4e98786cf5f2e027030b8e
+      internalID: 21300340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_03
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3c2a0bef2ebe51758003592118ba75
+      internalID: 21300342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_04
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f8cc4a7b6ae1c897f4d5b6be9dd440
+      internalID: 21300344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_05
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d827dd6639ce7a2795d012b73e8cb4e
+      internalID: 21300346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_06
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89b8de4125ec0986ebb66ca21fb329a
+      internalID: 21300348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_07
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907c271f082f86d2863a45f4e0877287
+      internalID: 21300350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_08
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6f16f20b25906ba4c1c959aa3f17f3
+      internalID: 21300352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_09
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34ea486b5cc1f91a9bb2dfeec0a52d67
+      internalID: 21300354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_10
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9089f60940cd4171068cd85645373ace
+      internalID: 21300356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_11
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef156b626308c16e6ae44a512fea66f
+      internalID: 21300358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_12
+      rect:
+        serializedVersion: 2
+        x: 2928
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f47b018beb374341ccc63e33f18fe1
+      internalID: 21300360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_13
+      rect:
+        serializedVersion: 2
+        x: 3172
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad20f9d3bfc759d256ca0fa1db5ddb4
+      internalID: 21300362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_14
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f92ca8666bd6b6789e078ae12bc4c48
+      internalID: 21300364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_15
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 244
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbb93d1d4b65404b87d697c503d17091
+      internalID: 21300366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96da0b9e06826bfb59afb3d854a62dbc
+      internalID: 21300368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa87ec3b691da5a394338ceb679a98f5
+      internalID: 21300370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_18
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2df1e3b5202e4c902677f9f13ecd8fc7
+      internalID: 21300372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e28361f65caed1720dc0b8c869d4cb
+      internalID: 21300374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_20
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c00162535e8c7c86d0754a6ce9e3b4
+      internalID: 21300376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_21
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988b3061a1f985da52c5fff2284ca384
+      internalID: 21300378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_22
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ada9cf8269d36130850dd56f80e1a4
+      internalID: 21300380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Eldritch_Death_south-west_23
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 0
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e487a813984e61299b6c3453060a93fc
+      internalID: 21300382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: b8145fa5bc1cf648b478f2556e2a1381
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Eldritch_Death_south_00: 21300000
+      Eldritch_Death_south_01: 21300002
+      Eldritch_Death_south_02: 21300004
+      Eldritch_Death_south_03: 21300006
+      Eldritch_Death_south_04: 21300008
+      Eldritch_Death_south_05: 21300010
+      Eldritch_Death_south_06: 21300012
+      Eldritch_Death_south_07: 21300014
+      Eldritch_Death_south_08: 21300016
+      Eldritch_Death_south_09: 21300018
+      Eldritch_Death_south_10: 21300020
+      Eldritch_Death_south_11: 21300022
+      Eldritch_Death_south_12: 21300024
+      Eldritch_Death_south_13: 21300026
+      Eldritch_Death_south_14: 21300028
+      Eldritch_Death_south_15: 21300030
+      Eldritch_Death_south_16: 21300032
+      Eldritch_Death_south_17: 21300034
+      Eldritch_Death_south_18: 21300036
+      Eldritch_Death_south_19: 21300038
+      Eldritch_Death_south_20: 21300040
+      Eldritch_Death_south_21: 21300042
+      Eldritch_Death_south_22: 21300044
+      Eldritch_Death_south_23: 21300046
+      Eldritch_Death_south-east_00: 21300048
+      Eldritch_Death_south-east_01: 21300050
+      Eldritch_Death_south-east_02: 21300052
+      Eldritch_Death_south-east_03: 21300054
+      Eldritch_Death_south-east_04: 21300056
+      Eldritch_Death_south-east_05: 21300058
+      Eldritch_Death_south-east_06: 21300060
+      Eldritch_Death_south-east_07: 21300062
+      Eldritch_Death_south-east_08: 21300064
+      Eldritch_Death_south-east_09: 21300066
+      Eldritch_Death_south-east_10: 21300068
+      Eldritch_Death_south-east_11: 21300070
+      Eldritch_Death_south-east_12: 21300072
+      Eldritch_Death_south-east_13: 21300074
+      Eldritch_Death_south-east_14: 21300076
+      Eldritch_Death_south-east_15: 21300078
+      Eldritch_Death_south-east_16: 21300080
+      Eldritch_Death_south-east_17: 21300082
+      Eldritch_Death_south-east_18: 21300084
+      Eldritch_Death_south-east_19: 21300086
+      Eldritch_Death_south-east_20: 21300088
+      Eldritch_Death_south-east_21: 21300090
+      Eldritch_Death_south-east_22: 21300092
+      Eldritch_Death_south-east_23: 21300094
+      Eldritch_Death_east_00: 21300096
+      Eldritch_Death_east_01: 21300098
+      Eldritch_Death_east_02: 21300100
+      Eldritch_Death_east_03: 21300102
+      Eldritch_Death_east_04: 21300104
+      Eldritch_Death_east_05: 21300106
+      Eldritch_Death_east_06: 21300108
+      Eldritch_Death_east_07: 21300110
+      Eldritch_Death_east_08: 21300112
+      Eldritch_Death_east_09: 21300114
+      Eldritch_Death_east_10: 21300116
+      Eldritch_Death_east_11: 21300118
+      Eldritch_Death_east_12: 21300120
+      Eldritch_Death_east_13: 21300122
+      Eldritch_Death_east_14: 21300124
+      Eldritch_Death_east_15: 21300126
+      Eldritch_Death_east_16: 21300128
+      Eldritch_Death_east_17: 21300130
+      Eldritch_Death_east_18: 21300132
+      Eldritch_Death_east_19: 21300134
+      Eldritch_Death_east_20: 21300136
+      Eldritch_Death_east_21: 21300138
+      Eldritch_Death_east_22: 21300140
+      Eldritch_Death_east_23: 21300142
+      Eldritch_Death_north-east_00: 21300144
+      Eldritch_Death_north-east_01: 21300146
+      Eldritch_Death_north-east_02: 21300148
+      Eldritch_Death_north-east_03: 21300150
+      Eldritch_Death_north-east_04: 21300152
+      Eldritch_Death_north-east_05: 21300154
+      Eldritch_Death_north-east_06: 21300156
+      Eldritch_Death_north-east_07: 21300158
+      Eldritch_Death_north-east_08: 21300160
+      Eldritch_Death_north-east_09: 21300162
+      Eldritch_Death_north-east_10: 21300164
+      Eldritch_Death_north-east_11: 21300166
+      Eldritch_Death_north-east_12: 21300168
+      Eldritch_Death_north-east_13: 21300170
+      Eldritch_Death_north-east_14: 21300172
+      Eldritch_Death_north-east_15: 21300174
+      Eldritch_Death_north-east_16: 21300176
+      Eldritch_Death_north-east_17: 21300178
+      Eldritch_Death_north-east_18: 21300180
+      Eldritch_Death_north-east_19: 21300182
+      Eldritch_Death_north-east_20: 21300184
+      Eldritch_Death_north-east_21: 21300186
+      Eldritch_Death_north-east_22: 21300188
+      Eldritch_Death_north-east_23: 21300190
+      Eldritch_Death_north_00: 21300192
+      Eldritch_Death_north_01: 21300194
+      Eldritch_Death_north_02: 21300196
+      Eldritch_Death_north_03: 21300198
+      Eldritch_Death_north_04: 21300200
+      Eldritch_Death_north_05: 21300202
+      Eldritch_Death_north_06: 21300204
+      Eldritch_Death_north_07: 21300206
+      Eldritch_Death_north_08: 21300208
+      Eldritch_Death_north_09: 21300210
+      Eldritch_Death_north_10: 21300212
+      Eldritch_Death_north_11: 21300214
+      Eldritch_Death_north_12: 21300216
+      Eldritch_Death_north_13: 21300218
+      Eldritch_Death_north_14: 21300220
+      Eldritch_Death_north_15: 21300222
+      Eldritch_Death_north_16: 21300224
+      Eldritch_Death_north_17: 21300226
+      Eldritch_Death_north_18: 21300228
+      Eldritch_Death_north_19: 21300230
+      Eldritch_Death_north_20: 21300232
+      Eldritch_Death_north_21: 21300234
+      Eldritch_Death_north_22: 21300236
+      Eldritch_Death_north_23: 21300238
+      Eldritch_Death_north-west_00: 21300240
+      Eldritch_Death_north-west_01: 21300242
+      Eldritch_Death_north-west_02: 21300244
+      Eldritch_Death_north-west_03: 21300246
+      Eldritch_Death_north-west_04: 21300248
+      Eldritch_Death_north-west_05: 21300250
+      Eldritch_Death_north-west_06: 21300252
+      Eldritch_Death_north-west_07: 21300254
+      Eldritch_Death_north-west_08: 21300256
+      Eldritch_Death_north-west_09: 21300258
+      Eldritch_Death_north-west_10: 21300260
+      Eldritch_Death_north-west_11: 21300262
+      Eldritch_Death_north-west_12: 21300264
+      Eldritch_Death_north-west_13: 21300266
+      Eldritch_Death_north-west_14: 21300268
+      Eldritch_Death_north-west_15: 21300270
+      Eldritch_Death_north-west_16: 21300272
+      Eldritch_Death_north-west_17: 21300274
+      Eldritch_Death_north-west_18: 21300276
+      Eldritch_Death_north-west_19: 21300278
+      Eldritch_Death_north-west_20: 21300280
+      Eldritch_Death_north-west_21: 21300282
+      Eldritch_Death_north-west_22: 21300284
+      Eldritch_Death_north-west_23: 21300286
+      Eldritch_Death_west_00: 21300288
+      Eldritch_Death_west_01: 21300290
+      Eldritch_Death_west_02: 21300292
+      Eldritch_Death_west_03: 21300294
+      Eldritch_Death_west_04: 21300296
+      Eldritch_Death_west_05: 21300298
+      Eldritch_Death_west_06: 21300300
+      Eldritch_Death_west_07: 21300302
+      Eldritch_Death_west_08: 21300304
+      Eldritch_Death_west_09: 21300306
+      Eldritch_Death_west_10: 21300308
+      Eldritch_Death_west_11: 21300310
+      Eldritch_Death_west_12: 21300312
+      Eldritch_Death_west_13: 21300314
+      Eldritch_Death_west_14: 21300316
+      Eldritch_Death_west_15: 21300318
+      Eldritch_Death_west_16: 21300320
+      Eldritch_Death_west_17: 21300322
+      Eldritch_Death_west_18: 21300324
+      Eldritch_Death_west_19: 21300326
+      Eldritch_Death_west_20: 21300328
+      Eldritch_Death_west_21: 21300330
+      Eldritch_Death_west_22: 21300332
+      Eldritch_Death_west_23: 21300334
+      Eldritch_Death_south-west_00: 21300336
+      Eldritch_Death_south-west_01: 21300338
+      Eldritch_Death_south-west_02: 21300340
+      Eldritch_Death_south-west_03: 21300342
+      Eldritch_Death_south-west_04: 21300344
+      Eldritch_Death_south-west_05: 21300346
+      Eldritch_Death_south-west_06: 21300348
+      Eldritch_Death_south-west_07: 21300350
+      Eldritch_Death_south-west_08: 21300352
+      Eldritch_Death_south-west_09: 21300354
+      Eldritch_Death_south-west_10: 21300356
+      Eldritch_Death_south-west_11: 21300358
+      Eldritch_Death_south-west_12: 21300360
+      Eldritch_Death_south-west_13: 21300362
+      Eldritch_Death_south-west_14: 21300364
+      Eldritch_Death_south-west_15: 21300366
+      Eldritch_Death_south-west_16: 21300368
+      Eldritch_Death_south-west_17: 21300370
+      Eldritch_Death_south-west_18: 21300372
+      Eldritch_Death_south-west_19: 21300374
+      Eldritch_Death_south-west_20: 21300376
+      Eldritch_Death_south-west_21: 21300378
+      Eldritch_Death_south-west_22: 21300380
+      Eldritch_Death_south-west_23: 21300382
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

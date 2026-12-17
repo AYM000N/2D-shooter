@@ -26,7 +26,7 @@ namespace DimensionalDeveloper.TankBuilder.Utility
                 
                 _name = value;
                 
-                var assetPath =  AssetDatabase.GetAssetPath(GetInstanceID());
+                var assetPath =  AssetDatabase.GetAssetPath(this);
                 AssetDatabase.RenameAsset(assetPath, value);
                 AssetDatabase.SaveAssets();
             }

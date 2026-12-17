@@ -1,0 +1,4 @@
+Character packs (Abyssal Jelly, Floating Eldritch Organism, Northern Pack Goat, Demonic Gothic Seraph):
+  created by elie automata. Free to use and modify, credit required, no standalone redistribution.
+Ground, walls and props: "Pixel Art Top Down - Basic" by Cainos (already in this project).
+Water, spikes, bridge, fan, magnet, bumper, door and chain pieces: made for this level to match Cainos.
